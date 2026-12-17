@@ -6,7 +6,7 @@ Polls the GA6 status endpoint. When a chart window is open it:
      the page knows (chart-library data, SVG/DOM data, tooltips, JSON responses),
   2. extracts exact revenue per date code,
   3. writes report.json + README.md + extract.txt, commits and pushes,
-  4. submits the commit permalink to the GA6 grader.
+  4. leaves grader submission to the user.
 
 Secrets (environment, never committed):
   GA6_QUERY   query string from the "Open your chart" link, i.e. everything after
@@ -659,7 +659,7 @@ def publish(result):
                 "is a GitHub Actions backup that takes over if the server goes quiet.\n"
                 "Steps: poll /night-chart-status -> when active open /questionData in headless Chromium ->\n"
                 "dump chart-library data, SVG/DOM data, hover tooltips and JSON responses -> read exact values\n"
-                "-> write report.json -> commit -> POST permalink to the grader.\n"
+                "-> write report.json -> commit and push to GitHub. Grader submission is manual.\n"
                 "Secret GA6_QUERY is supplied from the environment and is not in the repo.\n\n"
                 "----- dump_chart.py -----\n" + src)
     if DRY:
@@ -794,22 +794,9 @@ def main():
                 result = extract()
                 if result != last:
                     url = publish(result); last = result
-                if DRY:
-                    print(json.dumps(result)); return
-                if read_control().get("paused"):
-                    log("kill switch ON - not submitting"); continue
-                res = submit(url)
-                if res:
-                    log(f"graded: {res.get('correct')}/{res.get('total')} exact, best mark {res.get('score')}")
-                    lvl = "success" if res.get("score", 0) >= 1 else "warn"
-                    notify("graded", f"Submitted {len(result['values'])} dates: {res.get('correct')}/{res.get('total')} "
-                           f"exact, best mark {res.get('score')}", lvl)
-                    if res.get("score", 0) >= 1:
-                        write_status(False, res.get("score", 0), "done")
-                        notify("done", "Full mark recorded (score 1). Watcher stopped.", "success")
-                        return
-                else:
-                    notify("submit_error", f"Submission to the grader failed (attempt {attempts}/{MAX_ATTEMPTS})", "error")
+                # Safety: publish the report, but never submit automatically.
+                log("Report published. Automatic grader submission is disabled.")
+                return
             except Exception as e:  # noqa
                 log("attempt failed:", type(e).__name__, str(e)[:200])
                 notify("attempt_failed", f"Attempt {attempts}/{MAX_ATTEMPTS} failed: {type(e).__name__}: {str(e)[:120]}",
