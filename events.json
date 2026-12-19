@@ -134,5 +134,13 @@
   "level": "info",
   "kind": "started",
   "text": "Watcher started on actions: checking every 30s"
+ },
+ {
+  "id": "1797715948515-actions",
+  "t": "2026-12-19T21:32:28Z",
+  "host": "actions",
+  "level": "success",
+  "kind": "chart_open",
+  "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
  }
 ]
