@@ -128,19 +128,11 @@
   "text": "All 8 attempts used while the chart was open; still watching"
  },
  {
-  "id": "1797680073984-actions",
-  "t": "2026-12-19T11:34:33Z",
+  "id": "1797701130078-actions",
+  "t": "2026-12-19T17:25:30Z",
   "host": "actions",
   "level": "info",
   "kind": "started",
   "text": "Watcher started on actions: checking every 30s"
- },
- {
-  "id": "1797701090793-actions",
-  "t": "2026-12-19T17:24:50Z",
-  "host": "actions",
-  "level": "warn",
-  "kind": "stopped",
-  "text": "Watcher on actions reached the end of its window and stopped"
  }
 ]
