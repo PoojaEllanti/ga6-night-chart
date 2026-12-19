@@ -11622,3 +11622,5 @@
 2026-12-19 17:24:50 EVENT [warn] stopped: Watcher on actions reached the end of its window and stopped
 2026-12-19 23:16:08 [actions] polling /night-chart-status every 30s for 21000s
 2026-12-19 23:16:08 EVENT [info] started: Watcher started on actions: checking every 30s
+2026-12-19 23:16:11 chart is OPEN (best so far 0, attempt 1/8)
+2026-12-19 23:16:11 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
