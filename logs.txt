@@ -11895,3 +11895,42 @@
 2026-12-20 00:23:46 chart is OPEN (best so far 0, attempt 9/8)
 2026-12-20 00:23:46 attempt cap reached; still watching status
 2026-12-20 00:23:46 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
+2026-12-20 00:24:18 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:24:18 attempt cap reached; still watching status
+2026-12-20 00:24:49 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:24:49 attempt cap reached; still watching status
+2026-12-20 00:25:20 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:25:20 attempt cap reached; still watching status
+2026-12-20 00:25:50 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:25:50 attempt cap reached; still watching status
+2026-12-20 00:26:21 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:26:21 attempt cap reached; still watching status
+2026-12-20 00:26:52 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:26:52 attempt cap reached; still watching status
+2026-12-20 00:27:23 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:27:23 attempt cap reached; still watching status
+2026-12-20 00:27:53 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:27:53 attempt cap reached; still watching status
+2026-12-20 00:28:24 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:28:24 attempt cap reached; still watching status
+2026-12-20 00:28:55 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:28:55 attempt cap reached; still watching status
+2026-12-20 00:29:25 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:29:25 attempt cap reached; still watching status
+2026-12-20 00:29:56 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:29:56 attempt cap reached; still watching status
+2026-12-20 00:30:27 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:30:27 attempt cap reached; still watching status
+2026-12-20 00:30:57 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:30:57 attempt cap reached; still watching status
+2026-12-20 00:31:28 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:31:28 attempt cap reached; still watching status
+2026-12-20 00:31:59 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:31:59 attempt cap reached; still watching status
+2026-12-20 00:32:30 no chart open
+2026-12-20 00:33:00 no chart open
+2026-12-20 00:33:31 no chart open
+2026-12-20 00:34:02 no chart open
+2026-12-20 00:34:32 no chart open
+2026-12-20 00:35:03 no chart open
+2026-12-20 00:35:34 no chart open
