@@ -10930,1582 +10930,1537 @@
 2026-12-18 00:12:52 no chart open
 2026-12-18 00:13:23 no chart open
 2026-12-18 00:13:54 no chart open
-2026-12-19 17:25:30 [actions] polling /night-chart-status every 30s for 21000s
-2026-12-19 17:25:30 EVENT [info] started: Watcher started on actions: checking every 30s
-2026-12-19 17:25:33 no chart open
-2026-12-19 17:26:04 no chart open
-2026-12-19 17:26:35 no chart open
-2026-12-19 17:27:05 no chart open
-2026-12-19 17:27:36 no chart open
-2026-12-19 17:28:07 no chart open
-2026-12-19 17:28:38 no chart open
-2026-12-19 17:29:08 no chart open
-2026-12-19 17:29:39 no chart open
-2026-12-19 17:30:10 no chart open
-2026-12-19 17:30:41 no chart open
-2026-12-19 17:31:11 no chart open
-2026-12-19 17:31:42 no chart open
-2026-12-19 17:32:13 no chart open
-2026-12-19 17:32:44 no chart open
-2026-12-19 17:33:16 no chart open
-2026-12-19 17:33:46 no chart open
-2026-12-19 17:34:17 no chart open
-2026-12-19 17:34:48 no chart open
-2026-12-19 17:35:19 no chart open
-2026-12-19 17:35:49 no chart open
-2026-12-19 17:36:20 no chart open
-2026-12-19 17:36:51 no chart open
-2026-12-19 17:37:21 no chart open
-2026-12-19 17:37:52 no chart open
-2026-12-19 17:38:23 no chart open
-2026-12-19 17:38:54 no chart open
-2026-12-19 17:39:24 no chart open
-2026-12-19 17:39:55 no chart open
-2026-12-19 17:40:26 no chart open
-2026-12-19 17:40:58 no chart open
-2026-12-19 17:41:29 no chart open
-2026-12-19 17:41:59 no chart open
-2026-12-19 17:42:30 no chart open
-2026-12-19 17:43:01 no chart open
-2026-12-19 17:43:32 no chart open
-2026-12-19 17:44:02 no chart open
-2026-12-19 17:44:33 no chart open
-2026-12-19 17:45:04 no chart open
-2026-12-19 17:45:35 no chart open
-2026-12-19 17:46:05 no chart open
-2026-12-19 17:46:36 no chart open
-2026-12-19 17:47:07 no chart open
-2026-12-19 17:47:38 no chart open
-2026-12-19 17:48:08 no chart open
-2026-12-19 17:48:41 no chart open
-2026-12-19 17:49:11 no chart open
-2026-12-19 17:49:42 no chart open
-2026-12-19 17:50:13 no chart open
-2026-12-19 17:50:44 no chart open
-2026-12-19 17:51:15 no chart open
-2026-12-19 17:51:45 no chart open
-2026-12-19 17:52:16 no chart open
-2026-12-19 17:52:47 no chart open
-2026-12-19 17:53:17 no chart open
-2026-12-19 17:53:48 no chart open
-2026-12-19 17:54:19 no chart open
-2026-12-19 17:54:50 no chart open
-2026-12-19 17:55:20 no chart open
-2026-12-19 17:55:51 no chart open
-2026-12-19 17:56:23 no chart open
-2026-12-19 17:56:54 no chart open
-2026-12-19 17:57:25 no chart open
-2026-12-19 17:57:55 no chart open
-2026-12-19 17:58:26 no chart open
-2026-12-19 17:58:57 no chart open
-2026-12-19 17:59:28 no chart open
-2026-12-19 17:59:58 no chart open
-2026-12-19 18:00:29 no chart open
-2026-12-19 18:01:00 no chart open
-2026-12-19 18:01:31 no chart open
-2026-12-19 18:02:02 no chart open
-2026-12-19 18:02:32 no chart open
-2026-12-19 18:03:03 no chart open
-2026-12-19 18:03:34 no chart open
-2026-12-19 18:04:06 no chart open
-2026-12-19 18:04:37 no chart open
-2026-12-19 18:05:07 no chart open
-2026-12-19 18:05:38 no chart open
-2026-12-19 18:06:09 no chart open
-2026-12-19 18:06:40 no chart open
-2026-12-19 18:07:11 no chart open
-2026-12-19 18:07:41 no chart open
-2026-12-19 18:08:12 no chart open
-2026-12-19 18:08:43 no chart open
-2026-12-19 18:09:13 no chart open
-2026-12-19 18:09:44 no chart open
-2026-12-19 18:10:15 no chart open
-2026-12-19 18:10:45 no chart open
-2026-12-19 18:11:16 no chart open
-2026-12-19 18:11:48 no chart open
-2026-12-19 18:12:19 no chart open
-2026-12-19 18:12:50 no chart open
-2026-12-19 18:13:20 no chart open
-2026-12-19 18:13:51 no chart open
-2026-12-19 18:14:22 no chart open
-2026-12-19 18:14:53 no chart open
-2026-12-19 18:15:23 no chart open
-2026-12-19 18:15:54 no chart open
-2026-12-19 18:16:25 no chart open
-2026-12-19 18:16:56 no chart open
-2026-12-19 18:17:26 no chart open
-2026-12-19 18:17:57 no chart open
-2026-12-19 18:18:28 no chart open
-2026-12-19 18:18:59 no chart open
-2026-12-19 18:19:31 no chart open
-2026-12-19 18:20:02 no chart open
-2026-12-19 18:20:32 no chart open
-2026-12-19 18:21:03 no chart open
-2026-12-19 18:21:34 no chart open
-2026-12-19 18:22:05 no chart open
-2026-12-19 18:22:35 no chart open
-2026-12-19 18:23:06 no chart open
-2026-12-19 18:23:37 no chart open
-2026-12-19 18:24:08 no chart open
-2026-12-19 18:24:38 no chart open
-2026-12-19 18:25:09 no chart open
-2026-12-19 18:25:40 no chart open
-2026-12-19 18:26:11 no chart open
-2026-12-19 18:26:41 no chart open
-2026-12-19 18:27:14 no chart open
-2026-12-19 18:27:45 no chart open
-2026-12-19 18:28:15 no chart open
-2026-12-19 18:28:46 no chart open
-2026-12-19 18:29:17 no chart open
-2026-12-19 18:29:48 no chart open
-2026-12-19 18:30:18 no chart open
-2026-12-19 18:30:49 no chart open
-2026-12-19 18:31:20 no chart open
-2026-12-19 18:31:51 no chart open
-2026-12-19 18:32:21 no chart open
-2026-12-19 18:32:52 no chart open
-2026-12-19 18:33:23 no chart open
-2026-12-19 18:33:54 no chart open
-2026-12-19 18:34:24 no chart open
-2026-12-19 18:34:56 no chart open
-2026-12-19 18:35:27 no chart open
-2026-12-19 18:35:58 no chart open
-2026-12-19 18:36:29 no chart open
-2026-12-19 18:36:59 no chart open
-2026-12-19 18:37:30 no chart open
-2026-12-19 18:38:01 no chart open
-2026-12-19 18:38:32 no chart open
-2026-12-19 18:39:02 no chart open
-2026-12-19 18:39:33 no chart open
-2026-12-19 18:40:04 no chart open
-2026-12-19 18:40:34 no chart open
-2026-12-19 18:41:05 no chart open
-2026-12-19 18:41:36 no chart open
-2026-12-19 18:42:07 no chart open
-2026-12-19 18:42:39 no chart open
-2026-12-19 18:43:10 no chart open
-2026-12-19 18:43:40 no chart open
-2026-12-19 18:44:11 no chart open
-2026-12-19 18:44:42 no chart open
-2026-12-19 18:45:13 no chart open
-2026-12-19 18:45:43 no chart open
-2026-12-19 18:46:14 no chart open
-2026-12-19 18:46:45 no chart open
-2026-12-19 18:47:16 no chart open
-2026-12-19 18:47:46 no chart open
-2026-12-19 18:48:17 no chart open
-2026-12-19 18:48:48 no chart open
-2026-12-19 18:49:18 no chart open
-2026-12-19 18:49:49 no chart open
-2026-12-19 18:50:22 no chart open
-2026-12-19 18:50:52 no chart open
-2026-12-19 18:51:23 no chart open
-2026-12-19 18:51:55 no chart open
-2026-12-19 18:52:26 no chart open
-2026-12-19 18:52:56 no chart open
-2026-12-19 18:53:27 no chart open
-2026-12-19 18:53:58 no chart open
-2026-12-19 18:54:29 no chart open
-2026-12-19 18:54:59 no chart open
-2026-12-19 18:55:30 no chart open
-2026-12-19 18:56:01 no chart open
-2026-12-19 18:56:32 no chart open
-2026-12-19 18:57:02 no chart open
-2026-12-19 18:57:33 no chart open
-2026-12-19 18:58:05 no chart open
-2026-12-19 18:58:36 no chart open
-2026-12-19 18:59:07 no chart open
-2026-12-19 18:59:37 no chart open
-2026-12-19 19:00:08 no chart open
-2026-12-19 19:00:39 no chart open
-2026-12-19 19:01:10 no chart open
-2026-12-19 19:01:40 no chart open
-2026-12-19 19:02:11 no chart open
-2026-12-19 19:02:42 no chart open
-2026-12-19 19:03:13 no chart open
-2026-12-19 19:03:43 no chart open
-2026-12-19 19:04:14 no chart open
-2026-12-19 19:04:45 no chart open
-2026-12-19 19:05:16 no chart open
-2026-12-19 19:05:48 no chart open
-2026-12-19 19:06:19 no chart open
-2026-12-19 19:06:49 no chart open
-2026-12-19 19:07:20 no chart open
-2026-12-19 19:07:51 no chart open
-2026-12-19 19:08:22 no chart open
-2026-12-19 19:08:52 no chart open
-2026-12-19 19:09:23 no chart open
-2026-12-19 19:09:54 no chart open
-2026-12-19 19:10:25 no chart open
-2026-12-19 19:10:56 no chart open
-2026-12-19 19:11:26 no chart open
-2026-12-19 19:11:57 no chart open
-2026-12-19 19:12:28 no chart open
-2026-12-19 19:12:58 no chart open
-2026-12-19 19:13:31 no chart open
-2026-12-19 19:14:01 no chart open
-2026-12-19 19:14:32 no chart open
-2026-12-19 19:15:03 no chart open
-2026-12-19 19:15:33 no chart open
-2026-12-19 19:16:04 no chart open
-2026-12-19 19:16:35 no chart open
-2026-12-19 19:17:06 no chart open
-2026-12-19 19:17:36 no chart open
-2026-12-19 19:18:07 no chart open
-2026-12-19 19:18:38 no chart open
-2026-12-19 19:19:09 no chart open
-2026-12-19 19:19:39 no chart open
-2026-12-19 19:20:10 no chart open
-2026-12-19 19:20:41 no chart open
-2026-12-19 19:21:13 no chart open
-2026-12-19 19:21:44 no chart open
-2026-12-19 19:22:14 no chart open
-2026-12-19 19:22:45 no chart open
-2026-12-19 19:23:16 no chart open
-2026-12-19 19:23:47 no chart open
-2026-12-19 19:24:17 no chart open
-2026-12-19 19:24:48 no chart open
-2026-12-19 19:25:19 no chart open
-2026-12-19 19:25:50 no chart open
-2026-12-19 19:26:20 no chart open
-2026-12-19 19:26:51 no chart open
-2026-12-19 19:27:22 no chart open
-2026-12-19 19:27:52 no chart open
-2026-12-19 19:28:23 no chart open
-2026-12-19 19:28:55 no chart open
-2026-12-19 19:29:26 no chart open
-2026-12-19 19:29:57 no chart open
-2026-12-19 19:30:28 no chart open
-2026-12-19 19:30:58 no chart open
-2026-12-19 19:31:29 no chart open
-2026-12-19 19:32:00 no chart open
-2026-12-19 19:32:31 no chart open
-2026-12-19 19:33:01 no chart open
-2026-12-19 19:33:32 no chart open
-2026-12-19 19:34:03 no chart open
-2026-12-19 19:34:34 no chart open
-2026-12-19 19:35:04 no chart open
-2026-12-19 19:35:35 no chart open
-2026-12-19 19:36:06 no chart open
-2026-12-19 19:36:38 no chart open
-2026-12-19 19:37:09 no chart open
-2026-12-19 19:37:39 no chart open
-2026-12-19 19:38:10 no chart open
-2026-12-19 19:38:41 no chart open
-2026-12-19 19:39:12 no chart open
-2026-12-19 19:39:42 no chart open
-2026-12-19 19:40:13 no chart open
-2026-12-19 19:40:44 no chart open
-2026-12-19 19:41:15 no chart open
-2026-12-19 19:41:45 no chart open
-2026-12-19 19:42:16 no chart open
-2026-12-19 19:42:47 no chart open
-2026-12-19 19:43:17 no chart open
-2026-12-19 19:43:48 no chart open
-2026-12-19 19:44:20 no chart open
-2026-12-19 19:44:51 no chart open
-2026-12-19 19:45:23 no chart open
-2026-12-19 19:45:54 no chart open
-2026-12-19 19:46:25 no chart open
-2026-12-19 19:46:55 no chart open
-2026-12-19 19:47:26 no chart open
-2026-12-19 19:47:57 no chart open
-2026-12-19 19:48:28 no chart open
-2026-12-19 19:48:58 no chart open
-2026-12-19 19:49:29 no chart open
-2026-12-19 19:50:00 no chart open
-2026-12-19 19:50:31 no chart open
-2026-12-19 19:51:01 no chart open
-2026-12-19 19:51:32 no chart open
-2026-12-19 19:52:04 no chart open
-2026-12-19 19:52:35 no chart open
-2026-12-19 19:53:06 no chart open
-2026-12-19 19:53:36 no chart open
-2026-12-19 19:54:07 no chart open
-2026-12-19 19:54:43 no chart open
-2026-12-19 19:55:14 no chart open
-2026-12-19 19:55:45 no chart open
-2026-12-19 19:56:15 no chart open
-2026-12-19 19:56:46 no chart open
-2026-12-19 19:57:17 no chart open
-2026-12-19 19:57:47 no chart open
-2026-12-19 19:58:18 no chart open
-2026-12-19 19:58:49 no chart open
-2026-12-19 19:59:20 no chart open
-2026-12-19 19:59:52 no chart open
-2026-12-19 20:00:23 no chart open
-2026-12-19 20:00:53 no chart open
-2026-12-19 20:01:24 no chart open
-2026-12-19 20:01:55 no chart open
-2026-12-19 20:02:26 no chart open
-2026-12-19 20:02:56 no chart open
-2026-12-19 20:03:27 no chart open
-2026-12-19 20:03:58 no chart open
-2026-12-19 20:04:28 no chart open
-2026-12-19 20:04:59 no chart open
-2026-12-19 20:05:30 no chart open
-2026-12-19 20:06:00 no chart open
-2026-12-19 20:06:31 no chart open
-2026-12-19 20:07:02 no chart open
-2026-12-19 20:07:34 no chart open
-2026-12-19 20:08:05 no chart open
-2026-12-19 20:08:36 no chart open
-2026-12-19 20:09:07 no chart open
-2026-12-19 20:09:37 no chart open
-2026-12-19 20:10:08 no chart open
-2026-12-19 20:10:39 no chart open
-2026-12-19 20:11:10 no chart open
-2026-12-19 20:11:40 no chart open
-2026-12-19 20:12:11 no chart open
-2026-12-19 20:12:42 no chart open
-2026-12-19 20:13:13 no chart open
-2026-12-19 20:13:43 no chart open
-2026-12-19 20:14:14 no chart open
-2026-12-19 20:14:45 no chart open
-2026-12-19 20:15:17 no chart open
-2026-12-19 20:15:48 no chart open
-2026-12-19 20:16:18 no chart open
-2026-12-19 20:16:49 no chart open
-2026-12-19 20:17:20 no chart open
-2026-12-19 20:17:51 no chart open
-2026-12-19 20:18:21 no chart open
-2026-12-19 20:18:52 no chart open
-2026-12-19 20:19:23 no chart open
-2026-12-19 20:19:53 no chart open
-2026-12-19 20:20:24 no chart open
-2026-12-19 20:20:55 no chart open
-2026-12-19 20:21:26 no chart open
-2026-12-19 20:21:57 no chart open
-2026-12-19 20:22:27 no chart open
-2026-12-19 20:22:59 no chart open
-2026-12-19 20:23:30 no chart open
-2026-12-19 20:24:01 no chart open
-2026-12-19 20:24:32 no chart open
-2026-12-19 20:25:03 no chart open
-2026-12-19 20:25:33 no chart open
-2026-12-19 20:26:04 no chart open
-2026-12-19 20:26:35 no chart open
-2026-12-19 20:27:06 no chart open
-2026-12-19 20:27:36 no chart open
-2026-12-19 20:28:07 no chart open
-2026-12-19 20:28:38 no chart open
-2026-12-19 20:29:08 no chart open
-2026-12-19 20:29:39 no chart open
-2026-12-19 20:30:10 no chart open
-2026-12-19 20:30:42 no chart open
-2026-12-19 20:31:13 no chart open
-2026-12-19 20:31:43 no chart open
-2026-12-19 20:32:14 no chart open
-2026-12-19 20:32:45 no chart open
-2026-12-19 20:33:16 no chart open
-2026-12-19 20:33:47 no chart open
-2026-12-19 20:34:17 no chart open
-2026-12-19 20:34:52 no chart open
-2026-12-19 20:35:23 no chart open
-2026-12-19 20:35:54 no chart open
-2026-12-19 20:36:25 no chart open
-2026-12-19 20:36:56 no chart open
-2026-12-19 20:37:26 no chart open
-2026-12-19 20:37:57 no chart open
-2026-12-19 20:38:29 no chart open
-2026-12-19 20:39:00 no chart open
-2026-12-19 20:39:31 no chart open
-2026-12-19 20:40:01 no chart open
-2026-12-19 20:40:32 no chart open
-2026-12-19 20:41:03 no chart open
-2026-12-19 20:41:34 no chart open
-2026-12-19 20:42:04 no chart open
-2026-12-19 20:42:35 no chart open
-2026-12-19 20:43:06 no chart open
-2026-12-19 20:43:37 no chart open
-2026-12-19 20:44:07 no chart open
-2026-12-19 20:44:38 no chart open
-2026-12-19 20:45:09 no chart open
-2026-12-19 20:45:40 no chart open
-2026-12-19 20:46:12 no chart open
-2026-12-19 20:46:43 no chart open
-2026-12-19 20:47:13 no chart open
-2026-12-19 20:47:44 no chart open
-2026-12-19 20:48:15 no chart open
-2026-12-19 20:48:46 no chart open
-2026-12-19 20:49:17 no chart open
-2026-12-19 20:49:47 no chart open
-2026-12-19 20:50:18 no chart open
-2026-12-19 20:50:49 no chart open
-2026-12-19 20:51:20 no chart open
-2026-12-19 20:51:50 no chart open
-2026-12-19 20:52:21 no chart open
-2026-12-19 20:52:52 no chart open
-2026-12-19 20:53:22 no chart open
-2026-12-19 20:53:54 no chart open
-2026-12-19 20:54:25 no chart open
-2026-12-19 20:54:56 no chart open
-2026-12-19 20:55:27 no chart open
-2026-12-19 20:55:58 no chart open
-2026-12-19 20:56:28 no chart open
-2026-12-19 20:56:59 no chart open
-2026-12-19 20:57:30 no chart open
-2026-12-19 20:58:01 no chart open
-2026-12-19 20:58:31 no chart open
-2026-12-19 20:59:02 no chart open
-2026-12-19 20:59:33 no chart open
-2026-12-19 21:00:04 no chart open
-2026-12-19 21:00:34 no chart open
-2026-12-19 21:01:05 no chart open
-2026-12-19 21:01:37 no chart open
-2026-12-19 21:02:08 no chart open
-2026-12-19 21:02:39 no chart open
-2026-12-19 21:03:10 no chart open
-2026-12-19 21:03:40 no chart open
-2026-12-19 21:04:11 no chart open
-2026-12-19 21:04:42 no chart open
-2026-12-19 21:05:13 no chart open
-2026-12-19 21:05:43 no chart open
-2026-12-19 21:06:14 no chart open
-2026-12-19 21:06:45 no chart open
-2026-12-19 21:07:16 no chart open
-2026-12-19 21:07:46 no chart open
-2026-12-19 21:08:17 no chart open
-2026-12-19 21:08:48 no chart open
-2026-12-19 21:09:20 no chart open
-2026-12-19 21:09:51 no chart open
-2026-12-19 21:10:22 no chart open
-2026-12-19 21:10:52 no chart open
-2026-12-19 21:11:23 no chart open
-2026-12-19 21:11:54 no chart open
-2026-12-19 21:12:25 no chart open
-2026-12-19 21:12:56 no chart open
-2026-12-19 21:13:26 no chart open
-2026-12-19 21:13:57 no chart open
-2026-12-19 21:14:28 no chart open
-2026-12-19 21:14:58 no chart open
-2026-12-19 21:15:29 no chart open
-2026-12-19 21:16:00 no chart open
-2026-12-19 21:16:31 no chart open
-2026-12-19 21:17:03 no chart open
-2026-12-19 21:17:34 no chart open
-2026-12-19 21:18:04 no chart open
-2026-12-19 21:18:35 no chart open
-2026-12-19 21:19:06 no chart open
-2026-12-19 21:19:37 no chart open
-2026-12-19 21:20:07 no chart open
-2026-12-19 21:20:38 no chart open
-2026-12-19 21:21:09 no chart open
-2026-12-19 21:21:39 no chart open
-2026-12-19 21:22:10 no chart open
-2026-12-19 21:22:41 no chart open
-2026-12-19 21:23:12 no chart open
-2026-12-19 21:23:42 no chart open
-2026-12-19 21:24:13 no chart open
-2026-12-19 21:24:45 no chart open
-2026-12-19 21:25:16 no chart open
-2026-12-19 21:25:47 no chart open
-2026-12-19 21:26:17 no chart open
-2026-12-19 21:26:48 no chart open
-2026-12-19 21:27:19 no chart open
-2026-12-19 21:27:50 no chart open
-2026-12-19 21:28:20 no chart open
-2026-12-19 21:28:51 no chart open
-2026-12-19 21:29:22 no chart open
-2026-12-19 21:29:53 no chart open
-2026-12-19 21:30:24 no chart open
-2026-12-19 21:30:54 no chart open
-2026-12-19 21:31:25 no chart open
-2026-12-19 21:31:56 no chart open
-2026-12-19 21:32:28 chart is OPEN (best so far 0, attempt 1/8)
-2026-12-19 21:32:28 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
-2026-12-19 21:32:51 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:32:51 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:32:51 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:33:24 chart is OPEN (best so far 0, attempt 2/8)
-2026-12-19 21:33:45 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:33:45 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:33:45 EVENT [error] attempt_failed: Attempt 2/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:34:17 chart is OPEN (best so far 0, attempt 3/8)
-2026-12-19 21:34:39 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:34:39 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:34:39 EVENT [error] attempt_failed: Attempt 3/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:35:11 chart is OPEN (best so far 0, attempt 4/8)
-2026-12-19 21:35:33 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:35:33 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:35:33 EVENT [error] attempt_failed: Attempt 4/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:36:05 chart is OPEN (best so far 0, attempt 5/8)
-2026-12-19 21:36:27 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:36:27 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:36:27 EVENT [error] attempt_failed: Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:36:59 chart is OPEN (best so far 0, attempt 6/8)
-2026-12-19 21:37:21 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:37:21 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:37:21 EVENT [error] attempt_failed: Attempt 6/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:37:53 chart is OPEN (best so far 0, attempt 7/8)
-2026-12-19 21:38:15 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:38:15 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:38:15 EVENT [error] attempt_failed: Attempt 7/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:38:47 chart is OPEN (best so far 0, attempt 8/8)
-2026-12-19 21:39:09 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
-2026-12-19 21:39:09 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:39:09 EVENT [error] attempt_failed: Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
-2026-12-19 21:39:41 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:39:41 attempt cap reached; still watching status
-2026-12-19 21:39:41 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
-2026-12-19 21:40:13 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:40:13 attempt cap reached; still watching status
-2026-12-19 21:40:44 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:40:44 attempt cap reached; still watching status
-2026-12-19 21:41:15 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:41:15 attempt cap reached; still watching status
-2026-12-19 21:41:46 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:41:46 attempt cap reached; still watching status
-2026-12-19 21:42:16 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:42:16 attempt cap reached; still watching status
-2026-12-19 21:42:47 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:42:47 attempt cap reached; still watching status
-2026-12-19 21:43:18 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:43:18 attempt cap reached; still watching status
-2026-12-19 21:43:49 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:43:49 attempt cap reached; still watching status
-2026-12-19 21:44:19 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:44:19 attempt cap reached; still watching status
-2026-12-19 21:44:50 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:44:50 attempt cap reached; still watching status
-2026-12-19 21:45:21 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:45:21 attempt cap reached; still watching status
-2026-12-19 21:45:52 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:45:52 attempt cap reached; still watching status
-2026-12-19 21:46:22 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:46:22 attempt cap reached; still watching status
-2026-12-19 21:46:53 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:46:53 attempt cap reached; still watching status
-2026-12-19 21:47:24 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:47:24 attempt cap reached; still watching status
-2026-12-19 21:47:55 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:47:55 attempt cap reached; still watching status
-2026-12-19 21:48:25 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:48:25 attempt cap reached; still watching status
-2026-12-19 21:48:56 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:48:56 attempt cap reached; still watching status
-2026-12-19 21:49:27 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:49:27 attempt cap reached; still watching status
-2026-12-19 21:49:58 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:49:58 attempt cap reached; still watching status
-2026-12-19 21:50:28 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:50:28 attempt cap reached; still watching status
-2026-12-19 21:50:59 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:50:59 attempt cap reached; still watching status
-2026-12-19 21:51:30 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:51:30 attempt cap reached; still watching status
-2026-12-19 21:52:00 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:52:00 attempt cap reached; still watching status
-2026-12-19 21:52:31 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:52:31 attempt cap reached; still watching status
-2026-12-19 21:53:02 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:53:02 attempt cap reached; still watching status
-2026-12-19 21:53:33 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:53:33 attempt cap reached; still watching status
-2026-12-19 21:54:03 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:54:03 attempt cap reached; still watching status
-2026-12-19 21:54:34 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:54:34 attempt cap reached; still watching status
-2026-12-19 21:55:05 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:55:05 attempt cap reached; still watching status
-2026-12-19 21:55:36 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:55:36 attempt cap reached; still watching status
-2026-12-19 21:56:06 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:56:06 attempt cap reached; still watching status
-2026-12-19 21:56:37 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:56:37 attempt cap reached; still watching status
-2026-12-19 21:57:08 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:57:08 attempt cap reached; still watching status
-2026-12-19 21:57:39 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:57:39 attempt cap reached; still watching status
-2026-12-19 21:58:09 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:58:09 attempt cap reached; still watching status
-2026-12-19 21:58:40 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:58:40 attempt cap reached; still watching status
-2026-12-19 21:59:11 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:59:11 attempt cap reached; still watching status
-2026-12-19 21:59:42 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 21:59:42 attempt cap reached; still watching status
-2026-12-19 22:00:12 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:00:12 attempt cap reached; still watching status
-2026-12-19 22:00:43 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:00:43 attempt cap reached; still watching status
-2026-12-19 22:01:14 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:01:14 attempt cap reached; still watching status
-2026-12-19 22:01:45 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:01:45 attempt cap reached; still watching status
-2026-12-19 22:02:15 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:02:15 attempt cap reached; still watching status
-2026-12-19 22:02:46 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:02:46 attempt cap reached; still watching status
-2026-12-19 22:03:17 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:03:17 attempt cap reached; still watching status
-2026-12-19 22:03:48 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:03:48 attempt cap reached; still watching status
-2026-12-19 22:04:19 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:04:19 attempt cap reached; still watching status
-2026-12-19 22:04:49 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:04:49 attempt cap reached; still watching status
-2026-12-19 22:05:20 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:05:20 attempt cap reached; still watching status
-2026-12-19 22:05:51 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:05:51 attempt cap reached; still watching status
-2026-12-19 22:06:21 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:06:21 attempt cap reached; still watching status
-2026-12-19 22:06:52 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:06:52 attempt cap reached; still watching status
-2026-12-19 22:07:23 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:07:23 attempt cap reached; still watching status
-2026-12-19 22:07:54 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:07:54 attempt cap reached; still watching status
-2026-12-19 22:08:24 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:08:24 attempt cap reached; still watching status
-2026-12-19 22:08:55 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:08:55 attempt cap reached; still watching status
-2026-12-19 22:09:26 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:09:26 attempt cap reached; still watching status
-2026-12-19 22:09:57 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:09:57 attempt cap reached; still watching status
-2026-12-19 22:10:27 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:10:27 attempt cap reached; still watching status
-2026-12-19 22:10:58 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:10:58 attempt cap reached; still watching status
-2026-12-19 22:11:29 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:11:29 attempt cap reached; still watching status
-2026-12-19 22:12:00 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:12:00 attempt cap reached; still watching status
-2026-12-19 22:12:30 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:12:31 attempt cap reached; still watching status
-2026-12-19 22:13:01 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:13:01 attempt cap reached; still watching status
-2026-12-19 22:13:32 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:13:32 attempt cap reached; still watching status
-2026-12-19 22:14:03 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:14:03 attempt cap reached; still watching status
-2026-12-19 22:14:33 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:14:33 attempt cap reached; still watching status
-2026-12-19 22:15:04 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:15:04 attempt cap reached; still watching status
-2026-12-19 22:15:35 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:15:35 attempt cap reached; still watching status
-2026-12-19 22:16:06 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:16:06 attempt cap reached; still watching status
-2026-12-19 22:16:36 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:16:36 attempt cap reached; still watching status
-2026-12-19 22:17:07 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:17:07 attempt cap reached; still watching status
-2026-12-19 22:17:38 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:17:38 attempt cap reached; still watching status
-2026-12-19 22:18:09 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:18:09 attempt cap reached; still watching status
-2026-12-19 22:18:39 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:18:39 attempt cap reached; still watching status
-2026-12-19 22:19:10 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:19:10 attempt cap reached; still watching status
-2026-12-19 22:19:41 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:19:41 attempt cap reached; still watching status
-2026-12-19 22:20:11 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:20:11 attempt cap reached; still watching status
-2026-12-19 22:20:42 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:20:42 attempt cap reached; still watching status
-2026-12-19 22:21:13 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:21:13 attempt cap reached; still watching status
-2026-12-19 22:21:43 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:21:43 attempt cap reached; still watching status
-2026-12-19 22:22:14 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:22:14 attempt cap reached; still watching status
-2026-12-19 22:22:45 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:22:45 attempt cap reached; still watching status
-2026-12-19 22:23:16 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:23:16 attempt cap reached; still watching status
-2026-12-19 22:23:46 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:23:46 attempt cap reached; still watching status
-2026-12-19 22:24:17 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:24:17 attempt cap reached; still watching status
-2026-12-19 22:24:48 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:24:48 attempt cap reached; still watching status
-2026-12-19 22:25:19 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:25:19 attempt cap reached; still watching status
-2026-12-19 22:25:50 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:25:50 attempt cap reached; still watching status
-2026-12-19 22:26:20 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:26:20 attempt cap reached; still watching status
-2026-12-19 22:26:51 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:26:51 attempt cap reached; still watching status
-2026-12-19 22:27:22 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:27:22 attempt cap reached; still watching status
-2026-12-19 22:27:53 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:27:53 attempt cap reached; still watching status
-2026-12-19 22:28:23 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:28:23 attempt cap reached; still watching status
-2026-12-19 22:28:54 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:28:54 attempt cap reached; still watching status
-2026-12-19 22:29:25 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:29:25 attempt cap reached; still watching status
-2026-12-19 22:29:55 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:29:55 attempt cap reached; still watching status
-2026-12-19 22:30:26 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:30:26 attempt cap reached; still watching status
-2026-12-19 22:30:57 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:30:57 attempt cap reached; still watching status
-2026-12-19 22:31:28 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:31:28 attempt cap reached; still watching status
-2026-12-19 22:31:58 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:31:58 attempt cap reached; still watching status
-2026-12-19 22:32:29 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:32:29 attempt cap reached; still watching status
-2026-12-19 22:33:00 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:33:00 attempt cap reached; still watching status
-2026-12-19 22:33:31 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:33:31 attempt cap reached; still watching status
-2026-12-19 22:34:01 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:34:01 attempt cap reached; still watching status
-2026-12-19 22:34:32 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:34:32 attempt cap reached; still watching status
-2026-12-19 22:35:03 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:35:03 attempt cap reached; still watching status
-2026-12-19 22:35:34 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:35:34 attempt cap reached; still watching status
-2026-12-19 22:36:04 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:36:04 attempt cap reached; still watching status
-2026-12-19 22:36:35 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:36:35 attempt cap reached; still watching status
-2026-12-19 22:37:06 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:37:06 attempt cap reached; still watching status
-2026-12-19 22:37:36 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:37:36 attempt cap reached; still watching status
-2026-12-19 22:38:07 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:38:07 attempt cap reached; still watching status
-2026-12-19 22:38:38 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:38:38 attempt cap reached; still watching status
-2026-12-19 22:39:09 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:39:09 attempt cap reached; still watching status
-2026-12-19 22:39:40 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:39:40 attempt cap reached; still watching status
-2026-12-19 22:40:10 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:40:10 attempt cap reached; still watching status
-2026-12-19 22:40:10 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
-2026-12-19 22:40:42 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:40:42 attempt cap reached; still watching status
-2026-12-19 22:41:13 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:41:13 attempt cap reached; still watching status
-2026-12-19 22:41:44 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:41:44 attempt cap reached; still watching status
-2026-12-19 22:42:14 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:42:14 attempt cap reached; still watching status
-2026-12-19 22:42:45 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:42:45 attempt cap reached; still watching status
-2026-12-19 22:43:16 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:43:16 attempt cap reached; still watching status
-2026-12-19 22:43:46 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:43:46 attempt cap reached; still watching status
-2026-12-19 22:44:17 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:44:17 attempt cap reached; still watching status
-2026-12-19 22:44:48 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:44:48 attempt cap reached; still watching status
-2026-12-19 22:45:19 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:45:19 attempt cap reached; still watching status
-2026-12-19 22:45:49 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:45:49 attempt cap reached; still watching status
-2026-12-19 22:46:20 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:46:20 attempt cap reached; still watching status
-2026-12-19 22:46:51 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:46:51 attempt cap reached; still watching status
-2026-12-19 22:47:21 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:47:21 attempt cap reached; still watching status
-2026-12-19 22:47:52 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:47:52 attempt cap reached; still watching status
-2026-12-19 22:48:23 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:48:23 attempt cap reached; still watching status
-2026-12-19 22:48:54 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:48:54 attempt cap reached; still watching status
-2026-12-19 22:49:24 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:49:24 attempt cap reached; still watching status
-2026-12-19 22:49:55 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:49:55 attempt cap reached; still watching status
-2026-12-19 22:50:26 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:50:26 attempt cap reached; still watching status
-2026-12-19 22:50:56 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:50:56 attempt cap reached; still watching status
-2026-12-19 22:51:27 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:51:27 attempt cap reached; still watching status
-2026-12-19 22:51:58 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:51:58 attempt cap reached; still watching status
-2026-12-19 22:52:29 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:52:29 attempt cap reached; still watching status
-2026-12-19 22:52:59 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:52:59 attempt cap reached; still watching status
-2026-12-19 22:53:30 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:53:30 attempt cap reached; still watching status
-2026-12-19 22:54:01 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:54:01 attempt cap reached; still watching status
-2026-12-19 22:54:32 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:54:32 attempt cap reached; still watching status
-2026-12-19 22:55:02 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:55:02 attempt cap reached; still watching status
-2026-12-19 22:55:33 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:55:33 attempt cap reached; still watching status
-2026-12-19 22:56:04 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:56:04 attempt cap reached; still watching status
-2026-12-19 22:56:34 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:56:34 attempt cap reached; still watching status
-2026-12-19 22:57:05 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:57:05 attempt cap reached; still watching status
-2026-12-19 22:57:36 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:57:36 attempt cap reached; still watching status
-2026-12-19 22:58:07 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:58:07 attempt cap reached; still watching status
-2026-12-19 22:58:37 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:58:37 attempt cap reached; still watching status
-2026-12-19 22:59:08 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:59:08 attempt cap reached; still watching status
-2026-12-19 22:59:39 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 22:59:39 attempt cap reached; still watching status
-2026-12-19 23:00:10 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:00:10 attempt cap reached; still watching status
-2026-12-19 23:00:41 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:00:41 attempt cap reached; still watching status
-2026-12-19 23:01:11 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:01:11 attempt cap reached; still watching status
-2026-12-19 23:01:42 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:01:42 attempt cap reached; still watching status
-2026-12-19 23:02:13 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:02:13 attempt cap reached; still watching status
-2026-12-19 23:02:44 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:02:44 attempt cap reached; still watching status
-2026-12-19 23:03:14 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:03:14 attempt cap reached; still watching status
-2026-12-19 23:03:45 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:03:45 attempt cap reached; still watching status
-2026-12-19 23:04:16 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:04:16 attempt cap reached; still watching status
-2026-12-19 23:04:47 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:04:47 attempt cap reached; still watching status
-2026-12-19 23:05:17 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:05:17 attempt cap reached; still watching status
-2026-12-19 23:05:48 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:05:48 attempt cap reached; still watching status
-2026-12-19 23:06:19 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:06:19 attempt cap reached; still watching status
-2026-12-19 23:06:49 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:06:49 attempt cap reached; still watching status
-2026-12-19 23:07:20 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:07:20 attempt cap reached; still watching status
-2026-12-19 23:07:51 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:07:51 attempt cap reached; still watching status
-2026-12-19 23:08:22 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:08:22 attempt cap reached; still watching status
-2026-12-19 23:08:53 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:08:53 attempt cap reached; still watching status
-2026-12-19 23:09:23 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:09:23 attempt cap reached; still watching status
-2026-12-19 23:09:54 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:09:54 attempt cap reached; still watching status
-2026-12-19 23:10:25 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:10:25 attempt cap reached; still watching status
-2026-12-19 23:10:56 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:10:56 attempt cap reached; still watching status
-2026-12-19 23:11:26 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:11:26 attempt cap reached; still watching status
-2026-12-19 23:11:57 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:11:57 attempt cap reached; still watching status
-2026-12-19 23:12:28 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:12:28 attempt cap reached; still watching status
-2026-12-19 23:12:59 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:12:59 attempt cap reached; still watching status
-2026-12-19 23:13:30 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:13:30 attempt cap reached; still watching status
-2026-12-19 23:14:00 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:14:00 attempt cap reached; still watching status
-2026-12-19 23:14:31 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:14:31 attempt cap reached; still watching status
-2026-12-19 23:15:02 chart is OPEN (best so far 0, attempt 9/8)
-2026-12-19 23:15:02 attempt cap reached; still watching status
-2026-12-19 23:15:32 poll window ended
-2026-12-19 23:15:32 EVENT [warn] stopped: Watcher on actions reached the end of its window and stopped
-2026-12-20 05:06:46 [actions] polling /night-chart-status every 30s for 21000s
-2026-12-20 05:06:46 EVENT [info] started: Watcher started on actions: checking every 30s
-2026-12-20 05:06:49 no chart open
-2026-12-20 05:07:20 no chart open
-2026-12-20 05:07:50 no chart open
-2026-12-20 05:08:21 no chart open
-2026-12-20 05:08:52 no chart open
-2026-12-20 05:09:22 no chart open
-2026-12-20 05:09:53 no chart open
-2026-12-20 05:10:24 no chart open
-2026-12-20 05:10:55 no chart open
-2026-12-20 05:11:25 no chart open
-2026-12-20 05:11:56 no chart open
-2026-12-20 05:12:27 no chart open
-2026-12-20 05:12:57 no chart open
-2026-12-20 05:13:28 no chart open
-2026-12-20 05:13:59 no chart open
-2026-12-20 05:14:31 no chart open
-2026-12-20 05:15:01 no chart open
-2026-12-20 05:15:32 no chart open
-2026-12-20 05:16:03 no chart open
-2026-12-20 05:16:33 no chart open
-2026-12-20 05:17:04 no chart open
-2026-12-20 05:17:40 no chart open
-2026-12-20 05:18:10 no chart open
-2026-12-20 05:18:41 no chart open
-2026-12-20 05:19:12 no chart open
-2026-12-20 05:19:43 no chart open
-2026-12-20 05:20:13 no chart open
-2026-12-20 05:20:44 no chart open
-2026-12-20 05:21:15 no chart open
-2026-12-20 05:21:45 no chart open
-2026-12-20 05:22:17 no chart open
-2026-12-20 05:22:48 no chart open
-2026-12-20 05:23:19 no chart open
-2026-12-20 05:23:49 no chart open
-2026-12-20 05:24:20 no chart open
-2026-12-20 05:24:51 no chart open
-2026-12-20 05:25:22 no chart open
-2026-12-20 05:25:52 no chart open
-2026-12-20 05:26:23 no chart open
-2026-12-20 05:26:54 no chart open
-2026-12-20 05:27:24 no chart open
-2026-12-20 05:27:55 no chart open
-2026-12-20 05:28:26 no chart open
-2026-12-20 05:28:56 no chart open
-2026-12-20 05:29:27 no chart open
-2026-12-20 05:29:59 no chart open
-2026-12-20 05:30:30 no chart open
-2026-12-20 05:31:01 no chart open
-2026-12-20 05:31:31 no chart open
-2026-12-20 05:32:02 no chart open
-2026-12-20 05:32:33 no chart open
-2026-12-20 05:33:03 no chart open
-2026-12-20 05:33:34 no chart open
-2026-12-20 05:34:05 no chart open
-2026-12-20 05:34:35 no chart open
-2026-12-20 05:35:06 no chart open
-2026-12-20 05:35:37 no chart open
-2026-12-20 05:36:08 no chart open
-2026-12-20 05:36:38 no chart open
-2026-12-20 05:37:09 no chart open
-2026-12-20 05:37:41 no chart open
-2026-12-20 05:38:12 no chart open
-2026-12-20 05:38:42 no chart open
-2026-12-20 05:39:13 no chart open
-2026-12-20 05:39:44 no chart open
-2026-12-20 05:40:14 no chart open
-2026-12-20 05:40:45 no chart open
-2026-12-20 05:41:16 no chart open
-2026-12-20 05:41:46 no chart open
-2026-12-20 05:42:17 no chart open
-2026-12-20 05:42:48 no chart open
-2026-12-20 05:43:18 no chart open
-2026-12-20 05:43:49 no chart open
-2026-12-20 05:44:20 no chart open
-2026-12-20 05:44:50 no chart open
-2026-12-20 05:45:22 no chart open
-2026-12-20 05:45:53 no chart open
-2026-12-20 05:46:24 no chart open
-2026-12-20 05:46:55 no chart open
-2026-12-20 05:47:25 no chart open
-2026-12-20 05:47:56 no chart open
-2026-12-20 05:48:27 no chart open
-2026-12-20 05:48:57 no chart open
-2026-12-20 05:49:28 no chart open
-2026-12-20 05:49:59 no chart open
-2026-12-20 05:50:29 no chart open
-2026-12-20 05:51:00 no chart open
-2026-12-20 05:51:31 no chart open
-2026-12-20 05:52:01 no chart open
-2026-12-20 05:52:32 no chart open
-2026-12-20 05:53:04 no chart open
-2026-12-20 05:53:35 no chart open
-2026-12-20 05:54:05 no chart open
-2026-12-20 05:54:36 no chart open
-2026-12-20 05:55:07 no chart open
-2026-12-20 05:55:37 no chart open
-2026-12-20 05:56:08 no chart open
-2026-12-20 05:56:39 no chart open
-2026-12-20 05:57:10 no chart open
-2026-12-20 05:57:40 no chart open
-2026-12-20 05:58:11 no chart open
-2026-12-20 05:58:42 no chart open
-2026-12-20 05:59:12 no chart open
-2026-12-20 05:59:43 no chart open
-2026-12-20 06:00:14 no chart open
-2026-12-20 06:00:46 no chart open
-2026-12-20 06:01:16 no chart open
-2026-12-20 06:01:47 no chart open
-2026-12-20 06:02:18 no chart open
-2026-12-20 06:02:48 no chart open
-2026-12-20 06:03:19 no chart open
-2026-12-20 06:03:50 no chart open
-2026-12-20 06:04:21 no chart open
-2026-12-20 06:04:51 no chart open
-2026-12-20 06:05:22 no chart open
-2026-12-20 06:05:53 no chart open
-2026-12-20 06:06:23 no chart open
-2026-12-20 06:06:54 no chart open
-2026-12-20 06:07:25 no chart open
-2026-12-20 06:07:55 no chart open
-2026-12-20 06:08:27 no chart open
-2026-12-20 06:08:58 no chart open
-2026-12-20 06:09:29 no chart open
-2026-12-20 06:09:59 no chart open
-2026-12-20 06:10:30 no chart open
-2026-12-20 06:11:01 no chart open
-2026-12-20 06:11:32 no chart open
-2026-12-20 06:12:02 no chart open
-2026-12-20 06:12:33 no chart open
-2026-12-20 06:13:04 no chart open
-2026-12-20 06:13:34 no chart open
-2026-12-20 06:14:05 no chart open
-2026-12-20 06:14:36 no chart open
-2026-12-20 06:15:07 no chart open
-2026-12-20 06:15:37 no chart open
-2026-12-20 06:16:09 no chart open
-2026-12-20 06:16:40 no chart open
-2026-12-20 06:17:11 no chart open
-2026-12-20 06:17:41 no chart open
-2026-12-20 06:18:12 no chart open
-2026-12-20 06:18:43 no chart open
-2026-12-20 06:19:13 no chart open
-2026-12-20 06:19:44 no chart open
-2026-12-20 06:20:15 no chart open
-2026-12-20 06:20:45 no chart open
-2026-12-20 06:21:16 no chart open
-2026-12-20 06:21:47 no chart open
-2026-12-20 06:22:17 no chart open
-2026-12-20 06:22:48 no chart open
-2026-12-20 06:23:19 no chart open
-2026-12-20 06:23:51 no chart open
-2026-12-20 06:24:22 no chart open
-2026-12-20 06:24:53 no chart open
-2026-12-20 06:25:23 no chart open
-2026-12-20 06:25:54 no chart open
-2026-12-20 06:26:25 no chart open
-2026-12-20 06:26:55 no chart open
-2026-12-20 06:27:26 no chart open
-2026-12-20 06:27:57 no chart open
-2026-12-20 06:28:27 no chart open
-2026-12-20 06:28:58 no chart open
-2026-12-20 06:29:29 no chart open
-2026-12-20 06:29:59 no chart open
-2026-12-20 06:30:30 no chart open
-2026-12-20 06:31:01 no chart open
-2026-12-20 06:31:33 no chart open
-2026-12-20 06:32:03 no chart open
-2026-12-20 06:32:34 no chart open
-2026-12-20 06:33:05 no chart open
-2026-12-20 06:33:35 no chart open
-2026-12-20 06:34:06 no chart open
-2026-12-20 06:34:37 no chart open
-2026-12-20 06:35:08 no chart open
-2026-12-20 06:35:38 no chart open
-2026-12-20 06:36:09 no chart open
-2026-12-20 06:36:40 no chart open
-2026-12-20 06:37:10 no chart open
-2026-12-20 06:37:41 no chart open
-2026-12-20 06:38:12 no chart open
-2026-12-20 06:38:42 no chart open
-2026-12-20 06:39:14 no chart open
-2026-12-20 06:39:45 no chart open
-2026-12-20 06:40:16 no chart open
-2026-12-20 06:40:46 no chart open
-2026-12-20 06:41:17 no chart open
-2026-12-20 06:41:48 no chart open
-2026-12-20 06:42:18 no chart open
-2026-12-20 06:42:49 no chart open
-2026-12-20 06:43:20 no chart open
-2026-12-20 06:43:50 no chart open
-2026-12-20 06:44:21 no chart open
-2026-12-20 06:44:52 no chart open
-2026-12-20 06:45:22 no chart open
-2026-12-20 06:45:53 no chart open
-2026-12-20 06:46:24 no chart open
-2026-12-20 06:46:56 no chart open
-2026-12-20 06:47:27 no chart open
-2026-12-20 06:47:57 no chart open
-2026-12-20 06:48:29 no chart open
-2026-12-20 06:49:00 no chart open
-2026-12-20 06:49:31 no chart open
-2026-12-20 06:50:02 no chart open
-2026-12-20 06:50:32 no chart open
-2026-12-20 06:51:03 no chart open
-2026-12-20 06:51:34 no chart open
-2026-12-20 06:52:04 no chart open
-2026-12-20 06:52:35 no chart open
-2026-12-20 06:53:06 no chart open
-2026-12-20 06:53:37 no chart open
-2026-12-20 06:54:07 no chart open
-2026-12-20 06:54:39 no chart open
-2026-12-20 06:55:10 no chart open
-2026-12-20 06:55:41 no chart open
-2026-12-20 06:56:11 no chart open
-2026-12-20 06:56:42 no chart open
-2026-12-20 06:57:13 no chart open
-2026-12-20 06:57:44 no chart open
-2026-12-20 06:58:14 no chart open
-2026-12-20 06:58:45 no chart open
-2026-12-20 06:59:16 no chart open
-2026-12-20 06:59:47 no chart open
-2026-12-20 07:00:17 no chart open
-2026-12-20 07:00:48 no chart open
-2026-12-20 07:01:23 no chart open
-2026-12-20 07:01:54 no chart open
-2026-12-20 07:02:25 no chart open
-2026-12-20 07:02:56 no chart open
-2026-12-20 07:03:27 no chart open
-2026-12-20 07:03:58 no chart open
-2026-12-20 07:04:28 no chart open
-2026-12-20 07:04:59 no chart open
-2026-12-20 07:05:30 no chart open
-2026-12-20 07:06:00 no chart open
-2026-12-20 07:06:31 no chart open
-2026-12-20 07:07:02 no chart open
-2026-12-20 07:07:32 no chart open
-2026-12-20 07:08:03 no chart open
-2026-12-20 07:08:34 no chart open
-2026-12-20 07:09:05 no chart open
-2026-12-20 07:09:35 no chart open
-2026-12-20 07:10:08 no chart open
-2026-12-20 07:10:38 no chart open
-2026-12-20 07:11:09 no chart open
-2026-12-20 07:11:40 no chart open
-2026-12-20 07:12:10 no chart open
-2026-12-20 07:12:41 no chart open
-2026-12-20 07:13:12 no chart open
-2026-12-20 07:13:42 no chart open
-2026-12-20 07:14:13 no chart open
-2026-12-20 07:14:44 no chart open
-2026-12-20 07:15:14 no chart open
-2026-12-20 07:15:45 no chart open
-2026-12-20 07:16:16 no chart open
-2026-12-20 07:16:47 no chart open
-2026-12-20 07:17:17 no chart open
-2026-12-20 07:17:49 no chart open
-2026-12-20 07:18:20 no chart open
-2026-12-20 07:18:51 no chart open
-2026-12-20 07:19:21 no chart open
-2026-12-20 07:19:52 no chart open
-2026-12-20 07:20:23 no chart open
-2026-12-20 07:20:54 no chart open
-2026-12-20 07:21:24 no chart open
-2026-12-20 07:21:55 no chart open
-2026-12-20 07:22:26 no chart open
-2026-12-20 07:22:56 no chart open
-2026-12-20 07:23:27 no chart open
-2026-12-20 07:23:58 no chart open
-2026-12-20 07:24:28 no chart open
-2026-12-20 07:24:59 no chart open
-2026-12-20 07:25:31 no chart open
-2026-12-20 07:26:02 no chart open
-2026-12-20 07:26:32 no chart open
-2026-12-20 07:27:03 no chart open
-2026-12-20 07:27:34 no chart open
-2026-12-20 07:28:04 no chart open
-2026-12-20 07:28:35 no chart open
-2026-12-20 07:29:06 no chart open
-2026-12-20 07:29:37 no chart open
-2026-12-20 07:30:07 no chart open
-2026-12-20 07:30:38 no chart open
-2026-12-20 07:31:09 no chart open
-2026-12-20 07:31:39 no chart open
-2026-12-20 07:32:10 no chart open
-2026-12-20 07:32:41 no chart open
-2026-12-20 07:33:12 no chart open
-2026-12-20 07:33:43 no chart open
-2026-12-20 07:34:14 no chart open
-2026-12-20 07:34:45 no chart open
-2026-12-20 07:35:15 no chart open
-2026-12-20 07:35:46 no chart open
-2026-12-20 07:36:17 no chart open
-2026-12-20 07:36:47 no chart open
-2026-12-20 07:37:18 no chart open
-2026-12-20 07:37:49 no chart open
-2026-12-20 07:38:19 no chart open
-2026-12-20 07:38:50 no chart open
-2026-12-20 07:39:21 no chart open
-2026-12-20 07:39:51 no chart open
-2026-12-20 07:40:22 no chart open
-2026-12-20 07:40:54 no chart open
-2026-12-20 07:41:25 no chart open
-2026-12-20 07:41:55 no chart open
-2026-12-20 07:42:26 no chart open
-2026-12-20 07:42:57 no chart open
-2026-12-20 07:43:27 no chart open
-2026-12-20 07:43:58 no chart open
-2026-12-20 07:44:29 no chart open
-2026-12-20 07:45:00 no chart open
-2026-12-20 07:45:30 no chart open
-2026-12-20 07:46:01 no chart open
-2026-12-20 07:46:32 no chart open
-2026-12-20 07:47:02 no chart open
-2026-12-20 07:47:33 no chart open
-2026-12-20 07:48:04 no chart open
-2026-12-20 07:48:36 no chart open
-2026-12-20 07:49:07 no chart open
-2026-12-20 07:49:37 no chart open
-2026-12-20 07:50:08 no chart open
-2026-12-20 07:50:39 no chart open
-2026-12-20 07:51:10 no chart open
-2026-12-20 07:51:40 no chart open
-2026-12-20 07:52:11 no chart open
-2026-12-20 07:52:42 no chart open
-2026-12-20 07:53:12 no chart open
-2026-12-20 07:53:43 no chart open
-2026-12-20 07:54:14 no chart open
-2026-12-20 07:54:44 no chart open
-2026-12-20 07:55:15 no chart open
-2026-12-20 07:55:46 no chart open
-2026-12-20 07:56:18 no chart open
-2026-12-20 07:56:48 no chart open
-2026-12-20 07:57:19 no chart open
-2026-12-20 07:57:50 no chart open
-2026-12-20 07:58:21 no chart open
-2026-12-20 07:58:51 no chart open
-2026-12-20 07:59:22 no chart open
-2026-12-20 07:59:53 no chart open
-2026-12-20 08:00:23 no chart open
-2026-12-20 08:00:54 no chart open
-2026-12-20 08:01:25 no chart open
-2026-12-20 08:01:55 no chart open
-2026-12-20 08:02:26 no chart open
-2026-12-20 08:02:57 no chart open
-2026-12-20 08:03:28 no chart open
-2026-12-20 08:04:00 no chart open
-2026-12-20 08:04:31 no chart open
-2026-12-20 08:05:02 no chart open
-2026-12-20 08:05:33 no chart open
-2026-12-20 08:06:03 no chart open
-2026-12-20 08:06:34 no chart open
-2026-12-20 08:07:05 no chart open
-2026-12-20 08:07:35 no chart open
-2026-12-20 08:08:06 no chart open
-2026-12-20 08:08:37 no chart open
-2026-12-20 08:09:07 no chart open
-2026-12-20 08:09:38 no chart open
-2026-12-20 08:10:09 no chart open
-2026-12-20 08:10:40 no chart open
-2026-12-20 08:11:10 no chart open
-2026-12-20 08:11:42 no chart open
-2026-12-20 08:12:13 no chart open
-2026-12-20 08:12:44 no chart open
-2026-12-20 08:13:14 no chart open
-2026-12-20 08:13:45 no chart open
-2026-12-20 08:14:16 no chart open
-2026-12-20 08:14:46 no chart open
-2026-12-20 08:15:17 no chart open
-2026-12-20 08:15:48 no chart open
-2026-12-20 08:16:18 no chart open
-2026-12-20 08:16:49 no chart open
-2026-12-20 08:17:20 no chart open
-2026-12-20 08:17:50 no chart open
-2026-12-20 08:18:21 no chart open
-2026-12-20 08:18:52 no chart open
-2026-12-20 08:19:24 no chart open
-2026-12-20 08:19:55 no chart open
-2026-12-20 08:20:25 no chart open
-2026-12-20 08:20:56 no chart open
-2026-12-20 08:21:27 no chart open
-2026-12-20 08:21:57 no chart open
-2026-12-20 08:22:34 no chart open
-2026-12-20 08:23:04 no chart open
-2026-12-20 08:23:35 no chart open
-2026-12-20 08:24:06 no chart open
-2026-12-20 08:24:37 no chart open
-2026-12-20 08:25:07 no chart open
-2026-12-20 08:25:38 no chart open
-2026-12-20 08:26:09 no chart open
-2026-12-20 08:26:39 no chart open
-2026-12-20 08:27:11 no chart open
-2026-12-20 08:27:42 no chart open
-2026-12-20 08:28:13 no chart open
-2026-12-20 08:28:43 no chart open
-2026-12-20 08:29:19 no chart open
-2026-12-20 08:29:49 no chart open
-2026-12-20 08:30:20 no chart open
-2026-12-20 08:30:51 no chart open
-2026-12-20 08:31:21 no chart open
-2026-12-20 08:31:52 no chart open
-2026-12-20 08:32:23 no chart open
-2026-12-20 08:32:53 no chart open
-2026-12-20 08:33:24 no chart open
-2026-12-20 08:33:55 no chart open
-2026-12-20 08:34:25 no chart open
-2026-12-20 08:34:57 no chart open
-2026-12-20 08:35:28 no chart open
-2026-12-20 08:35:59 no chart open
-2026-12-20 08:36:29 no chart open
-2026-12-20 08:37:00 no chart open
-2026-12-20 08:37:31 no chart open
-2026-12-20 08:38:01 no chart open
-2026-12-20 08:38:32 no chart open
-2026-12-20 08:39:03 no chart open
-2026-12-20 08:39:34 no chart open
-2026-12-20 08:40:04 no chart open
-2026-12-20 08:40:35 no chart open
-2026-12-20 08:41:06 no chart open
-2026-12-20 08:41:36 no chart open
-2026-12-20 08:42:07 no chart open
-2026-12-20 08:42:39 no chart open
-2026-12-20 08:43:10 no chart open
-2026-12-20 08:43:41 no chart open
-2026-12-20 08:44:11 no chart open
-2026-12-20 08:44:42 no chart open
-2026-12-20 08:45:13 no chart open
-2026-12-20 08:45:43 no chart open
-2026-12-20 08:46:14 no chart open
-2026-12-20 08:46:45 no chart open
-2026-12-20 08:47:15 no chart open
-2026-12-20 08:47:46 no chart open
-2026-12-20 08:48:17 no chart open
-2026-12-20 08:48:47 no chart open
-2026-12-20 08:49:18 no chart open
-2026-12-20 08:49:49 no chart open
-2026-12-20 08:50:21 no chart open
-2026-12-20 08:50:52 no chart open
-2026-12-20 08:51:22 no chart open
-2026-12-20 08:51:53 no chart open
-2026-12-20 08:52:24 no chart open
-2026-12-20 08:52:54 no chart open
-2026-12-20 08:53:25 no chart open
-2026-12-20 08:53:56 no chart open
-2026-12-20 08:54:26 no chart open
-2026-12-20 08:54:57 no chart open
-2026-12-20 08:55:28 no chart open
-2026-12-20 08:55:58 no chart open
-2026-12-20 08:56:29 no chart open
-2026-12-20 08:57:00 no chart open
-2026-12-20 08:57:30 no chart open
-2026-12-20 08:58:02 no chart open
-2026-12-20 08:58:33 no chart open
-2026-12-20 08:59:04 no chart open
-2026-12-20 08:59:35 no chart open
-2026-12-20 09:00:05 no chart open
-2026-12-20 09:00:36 no chart open
-2026-12-20 09:01:07 no chart open
-2026-12-20 09:01:37 no chart open
-2026-12-20 09:02:08 no chart open
-2026-12-20 09:02:39 no chart open
-2026-12-20 09:03:09 no chart open
-2026-12-20 09:03:40 no chart open
-2026-12-20 09:04:11 no chart open
-2026-12-20 09:04:41 no chart open
-2026-12-20 09:05:12 no chart open
-2026-12-20 09:05:44 no chart open
-2026-12-20 09:06:15 no chart open
-2026-12-20 09:06:45 no chart open
-2026-12-20 09:07:16 no chart open
-2026-12-20 09:07:47 no chart open
-2026-12-20 09:08:18 no chart open
-2026-12-20 09:08:48 no chart open
-2026-12-20 09:09:19 no chart open
-2026-12-20 09:09:50 no chart open
-2026-12-20 09:10:20 no chart open
-2026-12-20 09:10:51 no chart open
-2026-12-20 09:11:22 no chart open
-2026-12-20 09:11:52 no chart open
-2026-12-20 09:12:23 no chart open
-2026-12-20 09:12:54 no chart open
-2026-12-20 09:13:26 no chart open
-2026-12-20 09:13:56 no chart open
-2026-12-20 09:14:27 no chart open
-2026-12-20 09:14:58 no chart open
-2026-12-20 09:15:28 no chart open
-2026-12-20 09:15:59 no chart open
-2026-12-20 09:16:30 no chart open
-2026-12-20 09:17:00 no chart open
-2026-12-20 09:17:31 no chart open
-2026-12-20 09:18:02 no chart open
-2026-12-20 09:18:33 no chart open
-2026-12-20 09:19:03 no chart open
-2026-12-20 09:19:34 no chart open
-2026-12-20 09:20:05 no chart open
-2026-12-20 09:20:35 no chart open
-2026-12-20 09:21:07 no chart open
-2026-12-20 09:21:38 no chart open
-2026-12-20 09:22:09 no chart open
-2026-12-20 09:22:39 no chart open
-2026-12-20 09:23:10 no chart open
-2026-12-20 09:23:41 no chart open
-2026-12-20 09:24:11 no chart open
-2026-12-20 09:24:42 no chart open
-2026-12-20 09:25:13 no chart open
-2026-12-20 09:25:44 no chart open
-2026-12-20 09:26:14 no chart open
-2026-12-20 09:26:45 no chart open
-2026-12-20 09:27:16 no chart open
-2026-12-20 09:27:46 no chart open
-2026-12-20 09:28:17 no chart open
-2026-12-20 09:28:49 no chart open
-2026-12-20 09:29:20 no chart open
-2026-12-20 09:29:50 no chart open
-2026-12-20 09:30:21 no chart open
-2026-12-20 09:30:52 no chart open
-2026-12-20 09:31:23 no chart open
-2026-12-20 09:31:53 no chart open
-2026-12-20 09:32:24 no chart open
-2026-12-20 09:32:55 no chart open
-2026-12-20 09:33:25 no chart open
-2026-12-20 09:33:56 no chart open
-2026-12-20 09:34:27 no chart open
-2026-12-20 09:34:57 no chart open
-2026-12-20 09:35:28 no chart open
-2026-12-20 09:35:59 no chart open
-2026-12-20 09:36:31 no chart open
-2026-12-20 09:37:02 no chart open
-2026-12-20 09:37:32 no chart open
-2026-12-20 09:38:03 no chart open
-2026-12-20 09:38:34 no chart open
-2026-12-20 09:39:04 no chart open
-2026-12-20 09:39:35 no chart open
-2026-12-20 09:40:06 no chart open
-2026-12-20 09:40:36 no chart open
-2026-12-20 09:41:07 no chart open
-2026-12-20 09:41:38 no chart open
-2026-12-20 09:42:09 no chart open
-2026-12-20 09:42:39 no chart open
-2026-12-20 09:43:10 no chart open
-2026-12-20 09:43:41 no chart open
-2026-12-20 09:44:13 no chart open
-2026-12-20 09:44:43 no chart open
-2026-12-20 09:45:14 no chart open
-2026-12-20 09:45:45 no chart open
-2026-12-20 09:46:15 no chart open
-2026-12-20 09:46:46 no chart open
-2026-12-20 09:47:17 no chart open
-2026-12-20 09:47:48 no chart open
-2026-12-20 09:48:18 no chart open
-2026-12-20 09:48:49 no chart open
-2026-12-20 09:49:20 no chart open
-2026-12-20 09:49:50 no chart open
-2026-12-20 09:50:27 no chart open
-2026-12-20 09:50:58 no chart open
-2026-12-20 09:51:28 no chart open
-2026-12-20 09:52:00 no chart open
-2026-12-20 09:52:31 no chart open
-2026-12-20 09:53:02 no chart open
-2026-12-20 09:53:32 no chart open
-2026-12-20 09:54:03 no chart open
-2026-12-20 09:54:34 no chart open
-2026-12-20 09:55:05 no chart open
-2026-12-20 09:55:35 no chart open
-2026-12-20 09:56:06 no chart open
-2026-12-20 09:56:37 no chart open
-2026-12-20 09:57:07 no chart open
-2026-12-20 09:57:38 no chart open
-2026-12-20 09:58:09 no chart open
-2026-12-20 09:58:40 no chart open
-2026-12-20 09:59:10 no chart open
-2026-12-20 09:59:42 no chart open
-2026-12-20 10:00:13 no chart open
-2026-12-20 10:00:44 no chart open
-2026-12-20 10:01:15 no chart open
-2026-12-20 10:01:45 no chart open
-2026-12-20 10:02:16 no chart open
-2026-12-20 10:02:47 no chart open
-2026-12-20 10:03:17 no chart open
-2026-12-20 10:03:48 no chart open
-2026-12-20 10:04:19 no chart open
-2026-12-20 10:04:49 no chart open
-2026-12-20 10:05:20 no chart open
-2026-12-20 10:05:51 no chart open
-2026-12-20 10:06:22 no chart open
-2026-12-20 10:06:52 no chart open
-2026-12-20 10:07:24 no chart open
-2026-12-20 10:07:55 no chart open
-2026-12-20 10:08:26 no chart open
-2026-12-20 10:08:56 no chart open
-2026-12-20 10:09:27 no chart open
-2026-12-20 10:09:58 no chart open
-2026-12-20 10:10:28 no chart open
-2026-12-20 10:10:59 no chart open
-2026-12-20 10:11:30 no chart open
-2026-12-20 10:12:01 no chart open
-2026-12-20 10:12:31 no chart open
-2026-12-20 10:13:02 no chart open
-2026-12-20 10:13:33 no chart open
-2026-12-20 10:14:03 no chart open
-2026-12-20 10:14:34 no chart open
-2026-12-20 10:15:06 no chart open
-2026-12-20 10:15:37 no chart open
-2026-12-20 10:16:07 no chart open
-2026-12-20 10:16:38 no chart open
-2026-12-20 10:17:09 no chart open
-2026-12-20 10:17:40 no chart open
-2026-12-20 10:18:10 no chart open
-2026-12-20 10:18:41 no chart open
-2026-12-20 10:19:12 no chart open
-2026-12-20 10:19:42 no chart open
-2026-12-20 10:20:13 no chart open
-2026-12-20 10:20:44 no chart open
-2026-12-20 10:21:14 no chart open
-2026-12-20 10:21:45 no chart open
-2026-12-20 10:22:16 no chart open
-2026-12-20 10:22:48 no chart open
-2026-12-20 10:23:18 no chart open
-2026-12-20 10:23:49 no chart open
-2026-12-20 10:24:20 no chart open
-2026-12-20 10:24:50 no chart open
-2026-12-20 10:25:21 no chart open
-2026-12-20 10:25:52 no chart open
-2026-12-20 10:26:23 no chart open
-2026-12-20 10:26:53 no chart open
-2026-12-20 10:27:24 no chart open
-2026-12-20 10:27:55 no chart open
-2026-12-20 10:28:25 no chart open
-2026-12-20 10:28:56 no chart open
-2026-12-20 10:29:27 no chart open
-2026-12-20 10:29:57 no chart open
-2026-12-20 10:30:29 no chart open
-2026-12-20 10:31:00 no chart open
-2026-12-20 10:31:31 no chart open
-2026-12-20 10:32:01 no chart open
-2026-12-20 10:32:32 no chart open
-2026-12-20 10:33:03 no chart open
-2026-12-20 10:33:33 no chart open
-2026-12-20 10:34:04 no chart open
-2026-12-20 10:34:35 no chart open
-2026-12-20 10:35:06 no chart open
-2026-12-20 10:35:36 no chart open
-2026-12-20 10:36:07 no chart open
-2026-12-20 10:36:38 no chart open
-2026-12-20 10:37:08 no chart open
-2026-12-20 10:37:40 no chart open
-2026-12-20 10:38:12 no chart open
-2026-12-20 10:38:43 no chart open
-2026-12-20 10:39:14 no chart open
-2026-12-20 10:39:45 no chart open
-2026-12-20 10:40:15 no chart open
-2026-12-20 10:40:46 no chart open
-2026-12-20 10:41:17 no chart open
-2026-12-20 10:41:47 no chart open
-2026-12-20 10:42:18 no chart open
-2026-12-20 10:42:49 no chart open
-2026-12-20 10:43:20 no chart open
-2026-12-20 10:43:50 no chart open
-2026-12-20 10:44:21 no chart open
-2026-12-20 10:44:52 no chart open
-2026-12-20 10:45:22 no chart open
-2026-12-20 10:45:54 no chart open
-2026-12-20 10:46:25 no chart open
-2026-12-20 10:46:56 no chart open
-2026-12-20 10:47:26 no chart open
-2026-12-20 10:47:57 no chart open
-2026-12-20 10:48:28 no chart open
-2026-12-20 10:48:59 no chart open
-2026-12-20 10:49:29 no chart open
-2026-12-20 10:50:00 no chart open
-2026-12-20 10:50:31 no chart open
-2026-12-20 10:51:01 no chart open
-2026-12-20 10:51:32 no chart open
-2026-12-20 10:52:03 no chart open
-2026-12-20 10:52:33 no chart open
-2026-12-20 10:53:04 no chart open
-2026-12-20 10:53:36 no chart open
-2026-12-20 10:54:07 no chart open
-2026-12-20 10:54:38 no chart open
-2026-12-20 10:55:08 no chart open
-2026-12-20 10:55:39 no chart open
-2026-12-20 10:56:10 no chart open
-2026-12-20 10:56:41 no chart open
-2026-12-20 10:57:11 poll window ended
-2026-12-20 10:57:11 EVENT [warn] stopped: Watcher on actions reached the end of its window and stopped
+2026-12-19 11:34:33 [actions] polling /night-chart-status every 30s for 21000s
+2026-12-19 11:34:33 EVENT [info] started: Watcher started on actions: checking every 30s
+2026-12-19 11:34:35 no chart open
+2026-12-19 11:35:06 no chart open
+2026-12-19 11:35:37 no chart open
+2026-12-19 11:36:07 no chart open
+2026-12-19 11:36:38 no chart open
+2026-12-19 11:37:08 no chart open
+2026-12-19 11:37:39 no chart open
+2026-12-19 11:38:09 no chart open
+2026-12-19 11:38:40 no chart open
+2026-12-19 11:39:10 no chart open
+2026-12-19 11:39:41 no chart open
+2026-12-19 11:40:11 no chart open
+2026-12-19 11:40:42 no chart open
+2026-12-19 11:41:12 no chart open
+2026-12-19 11:41:43 no chart open
+2026-12-19 11:42:14 no chart open
+2026-12-19 11:42:45 no chart open
+2026-12-19 11:43:16 no chart open
+2026-12-19 11:43:46 no chart open
+2026-12-19 11:44:17 no chart open
+2026-12-19 11:44:47 no chart open
+2026-12-19 11:45:18 no chart open
+2026-12-19 11:45:48 no chart open
+2026-12-19 11:46:19 no chart open
+2026-12-19 11:46:49 no chart open
+2026-12-19 11:47:20 no chart open
+2026-12-19 11:47:50 no chart open
+2026-12-19 11:48:21 no chart open
+2026-12-19 11:48:51 no chart open
+2026-12-19 11:49:22 no chart open
+2026-12-19 11:49:54 no chart open
+2026-12-19 11:50:24 no chart open
+2026-12-19 11:50:55 no chart open
+2026-12-19 11:51:25 no chart open
+2026-12-19 11:51:56 no chart open
+2026-12-19 11:52:26 no chart open
+2026-12-19 11:52:57 no chart open
+2026-12-19 11:53:27 no chart open
+2026-12-19 11:53:58 no chart open
+2026-12-19 11:54:28 no chart open
+2026-12-19 11:54:59 no chart open
+2026-12-19 11:55:30 no chart open
+2026-12-19 11:56:00 no chart open
+2026-12-19 11:56:31 no chart open
+2026-12-19 11:57:01 no chart open
+2026-12-19 11:57:33 no chart open
+2026-12-19 11:58:04 no chart open
+2026-12-19 11:58:34 no chart open
+2026-12-19 11:59:05 no chart open
+2026-12-19 11:59:35 no chart open
+2026-12-19 12:00:06 no chart open
+2026-12-19 12:00:36 no chart open
+2026-12-19 12:01:07 no chart open
+2026-12-19 12:01:37 no chart open
+2026-12-19 12:02:08 no chart open
+2026-12-19 12:02:38 no chart open
+2026-12-19 12:03:09 no chart open
+2026-12-19 12:03:39 no chart open
+2026-12-19 12:04:10 no chart open
+2026-12-19 12:04:40 no chart open
+2026-12-19 12:05:12 no chart open
+2026-12-19 12:05:43 no chart open
+2026-12-19 12:06:13 no chart open
+2026-12-19 12:06:44 no chart open
+2026-12-19 12:07:21 no chart open
+2026-12-19 12:07:52 no chart open
+2026-12-19 12:08:22 no chart open
+2026-12-19 12:08:53 no chart open
+2026-12-19 12:09:23 no chart open
+2026-12-19 12:09:54 no chart open
+2026-12-19 12:10:24 no chart open
+2026-12-19 12:10:55 no chart open
+2026-12-19 12:11:26 no chart open
+2026-12-19 12:11:56 no chart open
+2026-12-19 12:12:27 no chart open
+2026-12-19 12:12:58 no chart open
+2026-12-19 12:13:29 no chart open
+2026-12-19 12:13:59 no chart open
+2026-12-19 12:14:30 no chart open
+2026-12-19 12:15:00 no chart open
+2026-12-19 12:15:31 no chart open
+2026-12-19 12:16:02 no chart open
+2026-12-19 12:16:32 no chart open
+2026-12-19 12:17:03 no chart open
+2026-12-19 12:17:33 no chart open
+2026-12-19 12:18:04 no chart open
+2026-12-19 12:18:34 no chart open
+2026-12-19 12:19:05 no chart open
+2026-12-19 12:19:35 no chart open
+2026-12-19 12:20:06 no chart open
+2026-12-19 12:20:38 no chart open
+2026-12-19 12:21:08 no chart open
+2026-12-19 12:21:39 no chart open
+2026-12-19 12:22:09 no chart open
+2026-12-19 12:22:40 no chart open
+2026-12-19 12:23:10 no chart open
+2026-12-19 12:23:41 no chart open
+2026-12-19 12:24:11 no chart open
+2026-12-19 12:24:42 no chart open
+2026-12-19 12:25:12 no chart open
+2026-12-19 12:25:43 no chart open
+2026-12-19 12:26:14 no chart open
+2026-12-19 12:26:44 no chart open
+2026-12-19 12:27:15 no chart open
+2026-12-19 12:27:45 no chart open
+2026-12-19 12:28:17 no chart open
+2026-12-19 12:28:47 no chart open
+2026-12-19 12:29:18 no chart open
+2026-12-19 12:29:48 no chart open
+2026-12-19 12:30:19 no chart open
+2026-12-19 12:30:49 no chart open
+2026-12-19 12:31:20 no chart open
+2026-12-19 12:31:51 no chart open
+2026-12-19 12:32:21 no chart open
+2026-12-19 12:32:52 no chart open
+2026-12-19 12:33:22 no chart open
+2026-12-19 12:33:53 no chart open
+2026-12-19 12:34:23 no chart open
+2026-12-19 12:34:54 no chart open
+2026-12-19 12:35:24 no chart open
+2026-12-19 12:35:56 no chart open
+2026-12-19 12:36:27 no chart open
+2026-12-19 12:36:57 no chart open
+2026-12-19 12:37:28 no chart open
+2026-12-19 12:37:58 no chart open
+2026-12-19 12:38:29 no chart open
+2026-12-19 12:38:59 no chart open
+2026-12-19 12:39:30 no chart open
+2026-12-19 12:40:00 no chart open
+2026-12-19 12:40:31 no chart open
+2026-12-19 12:41:01 no chart open
+2026-12-19 12:41:32 no chart open
+2026-12-19 12:42:03 no chart open
+2026-12-19 12:42:33 no chart open
+2026-12-19 12:43:04 no chart open
+2026-12-19 12:43:35 no chart open
+2026-12-19 12:44:06 no chart open
+2026-12-19 12:44:36 no chart open
+2026-12-19 12:45:07 no chart open
+2026-12-19 12:45:37 no chart open
+2026-12-19 12:46:08 no chart open
+2026-12-19 12:46:39 no chart open
+2026-12-19 12:47:09 no chart open
+2026-12-19 12:47:40 no chart open
+2026-12-19 12:48:10 no chart open
+2026-12-19 12:48:41 no chart open
+2026-12-19 12:49:11 no chart open
+2026-12-19 12:49:42 no chart open
+2026-12-19 12:50:12 no chart open
+2026-12-19 12:50:43 no chart open
+2026-12-19 12:51:15 no chart open
+2026-12-19 12:51:45 no chart open
+2026-12-19 12:52:16 no chart open
+2026-12-19 12:52:46 no chart open
+2026-12-19 12:53:17 no chart open
+2026-12-19 12:53:47 no chart open
+2026-12-19 12:54:18 no chart open
+2026-12-19 12:54:48 no chart open
+2026-12-19 12:55:19 no chart open
+2026-12-19 12:55:49 no chart open
+2026-12-19 12:56:20 no chart open
+2026-12-19 12:56:50 no chart open
+2026-12-19 12:57:21 no chart open
+2026-12-19 12:57:51 no chart open
+2026-12-19 12:58:22 no chart open
+2026-12-19 12:58:54 no chart open
+2026-12-19 12:59:24 no chart open
+2026-12-19 12:59:55 no chart open
+2026-12-19 13:00:25 no chart open
+2026-12-19 13:00:56 no chart open
+2026-12-19 13:01:27 no chart open
+2026-12-19 13:01:57 no chart open
+2026-12-19 13:02:28 no chart open
+2026-12-19 13:02:58 no chart open
+2026-12-19 13:03:29 no chart open
+2026-12-19 13:03:59 no chart open
+2026-12-19 13:04:30 no chart open
+2026-12-19 13:05:00 no chart open
+2026-12-19 13:05:31 no chart open
+2026-12-19 13:06:01 no chart open
+2026-12-19 13:06:33 no chart open
+2026-12-19 13:07:04 no chart open
+2026-12-19 13:07:34 no chart open
+2026-12-19 13:08:05 no chart open
+2026-12-19 13:08:35 no chart open
+2026-12-19 13:09:06 no chart open
+2026-12-19 13:09:36 no chart open
+2026-12-19 13:10:07 no chart open
+2026-12-19 13:10:37 no chart open
+2026-12-19 13:11:08 no chart open
+2026-12-19 13:11:38 no chart open
+2026-12-19 13:12:09 no chart open
+2026-12-19 13:12:40 no chart open
+2026-12-19 13:13:10 no chart open
+2026-12-19 13:13:41 no chart open
+2026-12-19 13:14:12 no chart open
+2026-12-19 13:14:43 no chart open
+2026-12-19 13:15:14 no chart open
+2026-12-19 13:15:44 no chart open
+2026-12-19 13:16:15 no chart open
+2026-12-19 13:16:45 no chart open
+2026-12-19 13:17:16 no chart open
+2026-12-19 13:17:46 no chart open
+2026-12-19 13:18:17 no chart open
+2026-12-19 13:18:47 no chart open
+2026-12-19 13:19:18 no chart open
+2026-12-19 13:19:48 no chart open
+2026-12-19 13:20:19 no chart open
+2026-12-19 13:20:49 no chart open
+2026-12-19 13:21:20 no chart open
+2026-12-19 13:21:52 no chart open
+2026-12-19 13:22:22 no chart open
+2026-12-19 13:22:53 no chart open
+2026-12-19 13:23:23 no chart open
+2026-12-19 13:23:54 no chart open
+2026-12-19 13:24:24 no chart open
+2026-12-19 13:24:55 no chart open
+2026-12-19 13:25:25 no chart open
+2026-12-19 13:25:56 no chart open
+2026-12-19 13:26:26 no chart open
+2026-12-19 13:26:57 no chart open
+2026-12-19 13:27:27 no chart open
+2026-12-19 13:27:58 no chart open
+2026-12-19 13:28:29 no chart open
+2026-12-19 13:28:59 no chart open
+2026-12-19 13:29:31 no chart open
+2026-12-19 13:30:01 no chart open
+2026-12-19 13:30:32 no chart open
+2026-12-19 13:31:02 no chart open
+2026-12-19 13:31:33 no chart open
+2026-12-19 13:32:03 no chart open
+2026-12-19 13:32:34 no chart open
+2026-12-19 13:33:04 no chart open
+2026-12-19 13:33:35 no chart open
+2026-12-19 13:34:06 no chart open
+2026-12-19 13:34:36 no chart open
+2026-12-19 13:35:07 no chart open
+2026-12-19 13:35:37 no chart open
+2026-12-19 13:36:08 no chart open
+2026-12-19 13:36:38 no chart open
+2026-12-19 13:37:10 no chart open
+2026-12-19 13:37:40 no chart open
+2026-12-19 13:38:11 no chart open
+2026-12-19 13:38:42 no chart open
+2026-12-19 13:39:12 no chart open
+2026-12-19 13:39:43 no chart open
+2026-12-19 13:40:13 no chart open
+2026-12-19 13:40:44 no chart open
+2026-12-19 13:41:14 no chart open
+2026-12-19 13:41:45 no chart open
+2026-12-19 13:42:15 no chart open
+2026-12-19 13:42:46 no chart open
+2026-12-19 13:43:16 no chart open
+2026-12-19 13:43:47 no chart open
+2026-12-19 13:44:17 no chart open
+2026-12-19 13:44:49 no chart open
+2026-12-19 13:45:20 no chart open
+2026-12-19 13:45:50 no chart open
+2026-12-19 13:46:21 no chart open
+2026-12-19 13:46:51 no chart open
+2026-12-19 13:47:22 no chart open
+2026-12-19 13:47:52 no chart open
+2026-12-19 13:48:23 no chart open
+2026-12-19 13:48:56 no chart open
+2026-12-19 13:49:26 no chart open
+2026-12-19 13:49:57 no chart open
+2026-12-19 13:50:27 no chart open
+2026-12-19 13:50:58 no chart open
+2026-12-19 13:51:28 no chart open
+2026-12-19 13:51:59 no chart open
+2026-12-19 13:52:31 no chart open
+2026-12-19 13:53:01 no chart open
+2026-12-19 13:53:32 no chart open
+2026-12-19 13:54:02 no chart open
+2026-12-19 13:54:33 no chart open
+2026-12-19 13:55:03 no chart open
+2026-12-19 13:55:34 no chart open
+2026-12-19 13:56:04 no chart open
+2026-12-19 13:56:35 no chart open
+2026-12-19 13:57:05 no chart open
+2026-12-19 13:57:36 no chart open
+2026-12-19 13:58:06 no chart open
+2026-12-19 13:58:37 no chart open
+2026-12-19 13:59:07 no chart open
+2026-12-19 13:59:38 no chart open
+2026-12-19 14:00:10 no chart open
+2026-12-19 14:00:40 no chart open
+2026-12-19 14:01:11 no chart open
+2026-12-19 14:01:41 no chart open
+2026-12-19 14:02:12 no chart open
+2026-12-19 14:02:42 no chart open
+2026-12-19 14:03:13 no chart open
+2026-12-19 14:03:44 no chart open
+2026-12-19 14:04:14 no chart open
+2026-12-19 14:04:45 no chart open
+2026-12-19 14:05:15 no chart open
+2026-12-19 14:05:46 no chart open
+2026-12-19 14:06:16 no chart open
+2026-12-19 14:06:47 no chart open
+2026-12-19 14:07:17 no chart open
+2026-12-19 14:07:50 no chart open
+2026-12-19 14:08:20 no chart open
+2026-12-19 14:08:51 no chart open
+2026-12-19 14:09:21 no chart open
+2026-12-19 14:09:52 no chart open
+2026-12-19 14:10:22 no chart open
+2026-12-19 14:10:53 no chart open
+2026-12-19 14:11:23 no chart open
+2026-12-19 14:11:54 no chart open
+2026-12-19 14:12:24 no chart open
+2026-12-19 14:12:55 no chart open
+2026-12-19 14:13:25 no chart open
+2026-12-19 14:13:56 no chart open
+2026-12-19 14:14:27 no chart open
+2026-12-19 14:14:57 no chart open
+2026-12-19 14:15:29 no chart open
+2026-12-19 14:15:59 no chart open
+2026-12-19 14:16:30 no chart open
+2026-12-19 14:17:00 no chart open
+2026-12-19 14:17:31 no chart open
+2026-12-19 14:18:02 no chart open
+2026-12-19 14:18:32 no chart open
+2026-12-19 14:19:03 no chart open
+2026-12-19 14:19:33 no chart open
+2026-12-19 14:20:04 no chart open
+2026-12-19 14:20:34 no chart open
+2026-12-19 14:21:05 no chart open
+2026-12-19 14:21:35 no chart open
+2026-12-19 14:22:06 no chart open
+2026-12-19 14:22:36 no chart open
+2026-12-19 14:23:08 no chart open
+2026-12-19 14:23:39 no chart open
+2026-12-19 14:24:09 no chart open
+2026-12-19 14:24:40 no chart open
+2026-12-19 14:25:10 no chart open
+2026-12-19 14:25:41 no chart open
+2026-12-19 14:26:11 no chart open
+2026-12-19 14:26:42 no chart open
+2026-12-19 14:27:12 no chart open
+2026-12-19 14:27:43 no chart open
+2026-12-19 14:28:13 no chart open
+2026-12-19 14:28:44 no chart open
+2026-12-19 14:29:14 no chart open
+2026-12-19 14:29:45 no chart open
+2026-12-19 14:30:16 no chart open
+2026-12-19 14:30:47 no chart open
+2026-12-19 14:31:18 no chart open
+2026-12-19 14:31:49 no chart open
+2026-12-19 14:32:19 no chart open
+2026-12-19 14:32:50 no chart open
+2026-12-19 14:33:20 no chart open
+2026-12-19 14:33:51 no chart open
+2026-12-19 14:34:21 no chart open
+2026-12-19 14:34:52 no chart open
+2026-12-19 14:35:22 no chart open
+2026-12-19 14:35:53 no chart open
+2026-12-19 14:36:23 no chart open
+2026-12-19 14:36:54 no chart open
+2026-12-19 14:37:24 no chart open
+2026-12-19 14:37:55 no chart open
+2026-12-19 14:38:27 no chart open
+2026-12-19 14:38:57 no chart open
+2026-12-19 14:39:28 no chart open
+2026-12-19 14:39:58 no chart open
+2026-12-19 14:40:29 no chart open
+2026-12-19 14:40:59 no chart open
+2026-12-19 14:41:30 no chart open
+2026-12-19 14:42:00 no chart open
+2026-12-19 14:42:31 no chart open
+2026-12-19 14:43:01 no chart open
+2026-12-19 14:43:32 no chart open
+2026-12-19 14:44:03 no chart open
+2026-12-19 14:44:33 no chart open
+2026-12-19 14:45:04 no chart open
+2026-12-19 14:45:34 no chart open
+2026-12-19 14:46:06 no chart open
+2026-12-19 14:46:36 no chart open
+2026-12-19 14:47:07 no chart open
+2026-12-19 14:47:38 no chart open
+2026-12-19 14:48:08 no chart open
+2026-12-19 14:48:39 no chart open
+2026-12-19 14:49:09 no chart open
+2026-12-19 14:49:40 no chart open
+2026-12-19 14:50:10 no chart open
+2026-12-19 14:50:41 no chart open
+2026-12-19 14:51:11 no chart open
+2026-12-19 14:51:42 no chart open
+2026-12-19 14:52:12 no chart open
+2026-12-19 14:52:43 no chart open
+2026-12-19 14:53:13 no chart open
+2026-12-19 14:53:45 no chart open
+2026-12-19 14:54:16 no chart open
+2026-12-19 14:54:46 no chart open
+2026-12-19 14:55:17 no chart open
+2026-12-19 14:55:48 no chart open
+2026-12-19 14:56:18 no chart open
+2026-12-19 14:56:49 no chart open
+2026-12-19 14:57:19 no chart open
+2026-12-19 14:57:50 no chart open
+2026-12-19 14:58:20 no chart open
+2026-12-19 14:58:51 no chart open
+2026-12-19 14:59:21 no chart open
+2026-12-19 14:59:52 no chart open
+2026-12-19 15:00:22 no chart open
+2026-12-19 15:00:53 no chart open
+2026-12-19 15:01:25 no chart open
+2026-12-19 15:01:55 no chart open
+2026-12-19 15:02:26 no chart open
+2026-12-19 15:02:56 no chart open
+2026-12-19 15:03:27 no chart open
+2026-12-19 15:03:57 no chart open
+2026-12-19 15:04:28 no chart open
+2026-12-19 15:05:00 no chart open
+2026-12-19 15:05:31 no chart open
+2026-12-19 15:06:01 no chart open
+2026-12-19 15:06:32 no chart open
+2026-12-19 15:07:03 no chart open
+2026-12-19 15:07:33 no chart open
+2026-12-19 15:08:04 no chart open
+2026-12-19 15:08:34 no chart open
+2026-12-19 15:09:06 no chart open
+2026-12-19 15:09:36 no chart open
+2026-12-19 15:10:07 no chart open
+2026-12-19 15:10:37 no chart open
+2026-12-19 15:11:08 no chart open
+2026-12-19 15:11:39 no chart open
+2026-12-19 15:12:09 no chart open
+2026-12-19 15:12:40 no chart open
+2026-12-19 15:13:10 no chart open
+2026-12-19 15:13:41 no chart open
+2026-12-19 15:14:11 no chart open
+2026-12-19 15:14:42 no chart open
+2026-12-19 15:15:12 no chart open
+2026-12-19 15:15:43 no chart open
+2026-12-19 15:16:13 no chart open
+2026-12-19 15:16:45 no chart open
+2026-12-19 15:17:16 no chart open
+2026-12-19 15:17:46 no chart open
+2026-12-19 15:18:17 no chart open
+2026-12-19 15:18:47 no chart open
+2026-12-19 15:19:18 no chart open
+2026-12-19 15:19:48 no chart open
+2026-12-19 15:20:19 no chart open
+2026-12-19 15:20:49 no chart open
+2026-12-19 15:21:20 no chart open
+2026-12-19 15:21:50 no chart open
+2026-12-19 15:22:21 no chart open
+2026-12-19 15:22:52 no chart open
+2026-12-19 15:23:22 no chart open
+2026-12-19 15:23:53 no chart open
+2026-12-19 15:24:24 no chart open
+2026-12-19 15:24:55 no chart open
+2026-12-19 15:25:25 no chart open
+2026-12-19 15:25:56 no chart open
+2026-12-19 15:26:27 no chart open
+2026-12-19 15:26:57 no chart open
+2026-12-19 15:27:28 no chart open
+2026-12-19 15:27:58 no chart open
+2026-12-19 15:28:29 no chart open
+2026-12-19 15:28:59 no chart open
+2026-12-19 15:29:30 no chart open
+2026-12-19 15:30:00 no chart open
+2026-12-19 15:30:31 no chart open
+2026-12-19 15:31:01 no chart open
+2026-12-19 15:31:32 no chart open
+2026-12-19 15:32:04 no chart open
+2026-12-19 15:32:34 no chart open
+2026-12-19 15:33:05 no chart open
+2026-12-19 15:33:35 no chart open
+2026-12-19 15:34:06 no chart open
+2026-12-19 15:34:37 no chart open
+2026-12-19 15:35:07 no chart open
+2026-12-19 15:35:38 no chart open
+2026-12-19 15:36:08 no chart open
+2026-12-19 15:36:39 no chart open
+2026-12-19 15:37:09 no chart open
+2026-12-19 15:37:40 no chart open
+2026-12-19 15:38:10 no chart open
+2026-12-19 15:38:41 no chart open
+2026-12-19 15:39:11 no chart open
+2026-12-19 15:39:43 no chart open
+2026-12-19 15:40:14 no chart open
+2026-12-19 15:40:44 no chart open
+2026-12-19 15:41:15 no chart open
+2026-12-19 15:41:45 no chart open
+2026-12-19 15:42:16 no chart open
+2026-12-19 15:42:46 no chart open
+2026-12-19 15:43:17 no chart open
+2026-12-19 15:43:47 no chart open
+2026-12-19 15:44:18 no chart open
+2026-12-19 15:44:48 no chart open
+2026-12-19 15:45:19 no chart open
+2026-12-19 15:45:50 no chart open
+2026-12-19 15:46:20 no chart open
+2026-12-19 15:46:51 no chart open
+2026-12-19 15:47:22 no chart open
+2026-12-19 15:47:53 no chart open
+2026-12-19 15:48:23 no chart open
+2026-12-19 15:48:54 no chart open
+2026-12-19 15:49:24 no chart open
+2026-12-19 15:49:55 no chart open
+2026-12-19 15:50:25 no chart open
+2026-12-19 15:50:56 no chart open
+2026-12-19 15:51:27 no chart open
+2026-12-19 15:51:57 no chart open
+2026-12-19 15:52:28 no chart open
+2026-12-19 15:52:58 no chart open
+2026-12-19 15:53:29 no chart open
+2026-12-19 15:53:59 no chart open
+2026-12-19 15:54:30 no chart open
+2026-12-19 15:55:01 no chart open
+2026-12-19 15:55:32 no chart open
+2026-12-19 15:56:03 no chart open
+2026-12-19 15:56:33 no chart open
+2026-12-19 15:57:04 no chart open
+2026-12-19 15:57:34 no chart open
+2026-12-19 15:58:05 no chart open
+2026-12-19 15:58:35 no chart open
+2026-12-19 15:59:06 no chart open
+2026-12-19 15:59:36 no chart open
+2026-12-19 16:00:07 no chart open
+2026-12-19 16:00:37 no chart open
+2026-12-19 16:01:08 no chart open
+2026-12-19 16:01:38 no chart open
+2026-12-19 16:02:09 no chart open
+2026-12-19 16:02:41 no chart open
+2026-12-19 16:03:11 no chart open
+2026-12-19 16:03:42 no chart open
+2026-12-19 16:04:12 no chart open
+2026-12-19 16:04:43 no chart open
+2026-12-19 16:05:13 no chart open
+2026-12-19 16:05:44 no chart open
+2026-12-19 16:06:14 no chart open
+2026-12-19 16:06:45 no chart open
+2026-12-19 16:07:16 no chart open
+2026-12-19 16:07:46 no chart open
+2026-12-19 16:08:17 no chart open
+2026-12-19 16:08:47 no chart open
+2026-12-19 16:09:18 no chart open
+2026-12-19 16:09:48 no chart open
+2026-12-19 16:10:20 no chart open
+2026-12-19 16:10:51 no chart open
+2026-12-19 16:11:21 no chart open
+2026-12-19 16:11:52 no chart open
+2026-12-19 16:12:22 no chart open
+2026-12-19 16:12:53 no chart open
+2026-12-19 16:13:23 no chart open
+2026-12-19 16:13:54 no chart open
+2026-12-19 16:14:24 no chart open
+2026-12-19 16:14:55 no chart open
+2026-12-19 16:15:25 no chart open
+2026-12-19 16:15:56 no chart open
+2026-12-19 16:16:26 no chart open
+2026-12-19 16:16:57 no chart open
+2026-12-19 16:17:27 no chart open
+2026-12-19 16:17:59 no chart open
+2026-12-19 16:18:30 no chart open
+2026-12-19 16:19:00 no chart open
+2026-12-19 16:19:31 no chart open
+2026-12-19 16:20:01 no chart open
+2026-12-19 16:20:32 no chart open
+2026-12-19 16:21:02 no chart open
+2026-12-19 16:21:33 no chart open
+2026-12-19 16:22:04 no chart open
+2026-12-19 16:22:34 no chart open
+2026-12-19 16:23:05 no chart open
+2026-12-19 16:23:35 no chart open
+2026-12-19 16:24:06 no chart open
+2026-12-19 16:24:36 no chart open
+2026-12-19 16:25:07 no chart open
+2026-12-19 16:25:39 no chart open
+2026-12-19 16:26:09 no chart open
+2026-12-19 16:26:40 no chart open
+2026-12-19 16:27:10 no chart open
+2026-12-19 16:27:41 no chart open
+2026-12-19 16:28:11 no chart open
+2026-12-19 16:28:42 no chart open
+2026-12-19 16:29:12 no chart open
+2026-12-19 16:29:43 no chart open
+2026-12-19 16:30:13 no chart open
+2026-12-19 16:30:44 no chart open
+2026-12-19 16:31:14 no chart open
+2026-12-19 16:31:45 no chart open
+2026-12-19 16:32:15 no chart open
+2026-12-19 16:32:46 no chart open
+2026-12-19 16:33:18 no chart open
+2026-12-19 16:33:48 no chart open
+2026-12-19 16:34:19 no chart open
+2026-12-19 16:34:49 no chart open
+2026-12-19 16:35:20 no chart open
+2026-12-19 16:35:50 no chart open
+2026-12-19 16:36:21 no chart open
+2026-12-19 16:36:51 no chart open
+2026-12-19 16:37:22 no chart open
+2026-12-19 16:37:52 no chart open
+2026-12-19 16:38:23 no chart open
+2026-12-19 16:38:53 no chart open
+2026-12-19 16:39:24 no chart open
+2026-12-19 16:39:54 no chart open
+2026-12-19 16:40:25 no chart open
+2026-12-19 16:40:57 no chart open
+2026-12-19 16:41:27 no chart open
+2026-12-19 16:41:58 no chart open
+2026-12-19 16:42:28 no chart open
+2026-12-19 16:42:59 no chart open
+2026-12-19 16:43:30 no chart open
+2026-12-19 16:44:00 no chart open
+2026-12-19 16:44:31 no chart open
+2026-12-19 16:45:01 no chart open
+2026-12-19 16:45:32 no chart open
+2026-12-19 16:46:02 no chart open
+2026-12-19 16:46:33 no chart open
+2026-12-19 16:47:03 no chart open
+2026-12-19 16:47:34 no chart open
+2026-12-19 16:48:04 no chart open
+2026-12-19 16:48:36 no chart open
+2026-12-19 16:49:07 no chart open
+2026-12-19 16:49:37 no chart open
+2026-12-19 16:50:08 no chart open
+2026-12-19 16:50:38 no chart open
+2026-12-19 16:51:09 no chart open
+2026-12-19 16:51:39 no chart open
+2026-12-19 16:52:10 no chart open
+2026-12-19 16:52:40 no chart open
+2026-12-19 16:53:11 no chart open
+2026-12-19 16:53:41 no chart open
+2026-12-19 16:54:12 no chart open
+2026-12-19 16:54:42 no chart open
+2026-12-19 16:55:13 no chart open
+2026-12-19 16:55:43 no chart open
+2026-12-19 16:56:15 no chart open
+2026-12-19 16:56:46 no chart open
+2026-12-19 16:57:16 no chart open
+2026-12-19 16:57:47 no chart open
+2026-12-19 16:58:17 no chart open
+2026-12-19 16:58:48 no chart open
+2026-12-19 16:59:18 no chart open
+2026-12-19 16:59:49 no chart open
+2026-12-19 17:00:19 no chart open
+2026-12-19 17:00:50 no chart open
+2026-12-19 17:01:20 no chart open
+2026-12-19 17:01:51 no chart open
+2026-12-19 17:02:22 no chart open
+2026-12-19 17:02:52 no chart open
+2026-12-19 17:03:23 no chart open
+2026-12-19 17:03:54 no chart open
+2026-12-19 17:04:25 no chart open
+2026-12-19 17:04:55 no chart open
+2026-12-19 17:05:26 no chart open
+2026-12-19 17:05:57 no chart open
+2026-12-19 17:06:27 no chart open
+2026-12-19 17:06:58 no chart open
+2026-12-19 17:07:28 no chart open
+2026-12-19 17:07:59 no chart open
+2026-12-19 17:08:29 no chart open
+2026-12-19 17:09:00 no chart open
+2026-12-19 17:09:30 no chart open
+2026-12-19 17:10:01 no chart open
+2026-12-19 17:10:31 no chart open
+2026-12-19 17:11:02 no chart open
+2026-12-19 17:11:34 no chart open
+2026-12-19 17:12:04 no chart open
+2026-12-19 17:12:35 no chart open
+2026-12-19 17:13:05 no chart open
+2026-12-19 17:13:36 no chart open
+2026-12-19 17:14:06 no chart open
+2026-12-19 17:14:37 no chart open
+2026-12-19 17:15:07 no chart open
+2026-12-19 17:15:40 no chart open
+2026-12-19 17:16:11 no chart open
+2026-12-19 17:16:41 no chart open
+2026-12-19 17:17:12 no chart open
+2026-12-19 17:17:42 no chart open
+2026-12-19 17:18:13 no chart open
+2026-12-19 17:18:43 no chart open
+2026-12-19 17:19:15 no chart open
+2026-12-19 17:19:46 no chart open
+2026-12-19 17:20:16 no chart open
+2026-12-19 17:20:47 no chart open
+2026-12-19 17:21:17 no chart open
+2026-12-19 17:21:48 no chart open
+2026-12-19 17:22:18 no chart open
+2026-12-19 17:22:49 no chart open
+2026-12-19 17:23:19 no chart open
+2026-12-19 17:23:50 no chart open
+2026-12-19 17:24:20 no chart open
+2026-12-19 17:24:50 poll window ended
+2026-12-19 17:24:50 EVENT [warn] stopped: Watcher on actions reached the end of its window and stopped
+2026-12-19 23:16:08 [actions] polling /night-chart-status every 30s for 21000s
+2026-12-19 23:16:08 EVENT [info] started: Watcher started on actions: checking every 30s
+2026-12-19 23:16:11 chart is OPEN (best so far 0, attempt 1/8)
+2026-12-19 23:16:11 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
+2026-12-19 23:16:34 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:16:34 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:16:34 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:17:06 chart is OPEN (best so far 0, attempt 2/8)
+2026-12-19 23:17:28 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:17:28 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:17:28 EVENT [error] attempt_failed: Attempt 2/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:18:00 chart is OPEN (best so far 0, attempt 3/8)
+2026-12-19 23:18:22 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:18:22 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:18:22 EVENT [error] attempt_failed: Attempt 3/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:18:54 chart is OPEN (best so far 0, attempt 4/8)
+2026-12-19 23:19:15 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:19:15 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:19:15 EVENT [error] attempt_failed: Attempt 4/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:19:48 chart is OPEN (best so far 0, attempt 5/8)
+2026-12-19 23:20:10 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:20:10 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:20:10 EVENT [error] attempt_failed: Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:20:41 chart is OPEN (best so far 0, attempt 6/8)
+2026-12-19 23:21:03 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:21:03 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:21:03 EVENT [error] attempt_failed: Attempt 6/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:21:35 chart is OPEN (best so far 0, attempt 7/8)
+2026-12-19 23:21:57 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:21:57 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:21:57 EVENT [error] attempt_failed: Attempt 7/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:22:29 chart is OPEN (best so far 0, attempt 8/8)
+2026-12-19 23:22:51 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-19 23:22:51 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:22:51 EVENT [error] attempt_failed: Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-19 23:23:23 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:23:23 attempt cap reached; still watching status
+2026-12-19 23:23:23 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
+2026-12-19 23:23:55 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:23:55 attempt cap reached; still watching status
+2026-12-19 23:24:26 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:24:26 attempt cap reached; still watching status
+2026-12-19 23:24:56 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:24:56 attempt cap reached; still watching status
+2026-12-19 23:25:27 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:25:27 attempt cap reached; still watching status
+2026-12-19 23:25:58 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:25:58 attempt cap reached; still watching status
+2026-12-19 23:26:28 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:26:28 attempt cap reached; still watching status
+2026-12-19 23:26:59 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:26:59 attempt cap reached; still watching status
+2026-12-19 23:27:30 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:27:30 attempt cap reached; still watching status
+2026-12-19 23:28:01 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:28:01 attempt cap reached; still watching status
+2026-12-19 23:28:31 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:28:31 attempt cap reached; still watching status
+2026-12-19 23:29:02 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:29:02 attempt cap reached; still watching status
+2026-12-19 23:29:33 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:29:33 attempt cap reached; still watching status
+2026-12-19 23:30:03 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:30:03 attempt cap reached; still watching status
+2026-12-19 23:30:34 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:30:34 attempt cap reached; still watching status
+2026-12-19 23:31:05 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:31:05 attempt cap reached; still watching status
+2026-12-19 23:31:35 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:31:35 attempt cap reached; still watching status
+2026-12-19 23:32:06 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:32:06 attempt cap reached; still watching status
+2026-12-19 23:32:37 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:32:37 attempt cap reached; still watching status
+2026-12-19 23:33:07 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:33:07 attempt cap reached; still watching status
+2026-12-19 23:33:38 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:33:38 attempt cap reached; still watching status
+2026-12-19 23:34:09 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:34:09 attempt cap reached; still watching status
+2026-12-19 23:34:39 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:34:39 attempt cap reached; still watching status
+2026-12-19 23:35:10 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:35:10 attempt cap reached; still watching status
+2026-12-19 23:35:41 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:35:41 attempt cap reached; still watching status
+2026-12-19 23:36:11 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:36:11 attempt cap reached; still watching status
+2026-12-19 23:36:42 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:36:42 attempt cap reached; still watching status
+2026-12-19 23:37:13 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:37:13 attempt cap reached; still watching status
+2026-12-19 23:37:44 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:37:44 attempt cap reached; still watching status
+2026-12-19 23:38:14 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:38:14 attempt cap reached; still watching status
+2026-12-19 23:38:45 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:38:45 attempt cap reached; still watching status
+2026-12-19 23:39:16 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:39:16 attempt cap reached; still watching status
+2026-12-19 23:39:46 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:39:46 attempt cap reached; still watching status
+2026-12-19 23:40:17 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:40:17 attempt cap reached; still watching status
+2026-12-19 23:40:48 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:40:48 attempt cap reached; still watching status
+2026-12-19 23:41:18 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:41:18 attempt cap reached; still watching status
+2026-12-19 23:41:49 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:41:49 attempt cap reached; still watching status
+2026-12-19 23:42:20 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:42:20 attempt cap reached; still watching status
+2026-12-19 23:42:50 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:42:50 attempt cap reached; still watching status
+2026-12-19 23:43:21 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:43:21 attempt cap reached; still watching status
+2026-12-19 23:43:52 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:43:52 attempt cap reached; still watching status
+2026-12-19 23:44:23 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:44:23 attempt cap reached; still watching status
+2026-12-19 23:44:53 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:44:53 attempt cap reached; still watching status
+2026-12-19 23:45:24 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:45:24 attempt cap reached; still watching status
+2026-12-19 23:45:55 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:45:55 attempt cap reached; still watching status
+2026-12-19 23:46:25 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:46:25 attempt cap reached; still watching status
+2026-12-19 23:46:56 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:46:56 attempt cap reached; still watching status
+2026-12-19 23:47:27 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:47:27 attempt cap reached; still watching status
+2026-12-19 23:47:57 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:47:57 attempt cap reached; still watching status
+2026-12-19 23:48:28 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:48:28 attempt cap reached; still watching status
+2026-12-19 23:48:59 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:48:59 attempt cap reached; still watching status
+2026-12-19 23:49:29 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:49:29 attempt cap reached; still watching status
+2026-12-19 23:50:00 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:50:00 attempt cap reached; still watching status
+2026-12-19 23:50:31 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:50:31 attempt cap reached; still watching status
+2026-12-19 23:51:01 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:51:01 attempt cap reached; still watching status
+2026-12-19 23:51:32 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:51:32 attempt cap reached; still watching status
+2026-12-19 23:52:03 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:52:03 attempt cap reached; still watching status
+2026-12-19 23:52:34 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:52:34 attempt cap reached; still watching status
+2026-12-19 23:53:04 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:53:04 attempt cap reached; still watching status
+2026-12-19 23:53:35 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:53:35 attempt cap reached; still watching status
+2026-12-19 23:54:06 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:54:06 attempt cap reached; still watching status
+2026-12-19 23:54:36 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:54:36 attempt cap reached; still watching status
+2026-12-19 23:55:07 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:55:07 attempt cap reached; still watching status
+2026-12-19 23:55:38 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:55:38 attempt cap reached; still watching status
+2026-12-19 23:56:08 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:56:08 attempt cap reached; still watching status
+2026-12-19 23:56:39 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:56:39 attempt cap reached; still watching status
+2026-12-19 23:57:10 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:57:10 attempt cap reached; still watching status
+2026-12-19 23:57:41 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:57:41 attempt cap reached; still watching status
+2026-12-19 23:58:11 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:58:11 attempt cap reached; still watching status
+2026-12-19 23:58:42 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:58:42 attempt cap reached; still watching status
+2026-12-19 23:59:13 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:59:13 attempt cap reached; still watching status
+2026-12-19 23:59:43 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 23:59:43 attempt cap reached; still watching status
+2026-12-20 00:00:14 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:00:14 attempt cap reached; still watching status
+2026-12-20 00:00:45 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:00:45 attempt cap reached; still watching status
+2026-12-20 00:01:16 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:01:16 attempt cap reached; still watching status
+2026-12-20 00:01:46 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:01:46 attempt cap reached; still watching status
+2026-12-20 00:02:17 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:02:17 attempt cap reached; still watching status
+2026-12-20 00:02:48 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:02:48 attempt cap reached; still watching status
+2026-12-20 00:03:18 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:03:18 attempt cap reached; still watching status
+2026-12-20 00:03:49 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:03:49 attempt cap reached; still watching status
+2026-12-20 00:04:20 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:04:20 attempt cap reached; still watching status
+2026-12-20 00:04:50 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:04:50 attempt cap reached; still watching status
+2026-12-20 00:05:21 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:05:21 attempt cap reached; still watching status
+2026-12-20 00:05:52 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:05:52 attempt cap reached; still watching status
+2026-12-20 00:06:23 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:06:23 attempt cap reached; still watching status
+2026-12-20 00:06:53 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:06:53 attempt cap reached; still watching status
+2026-12-20 00:07:24 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:07:24 attempt cap reached; still watching status
+2026-12-20 00:07:55 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:07:55 attempt cap reached; still watching status
+2026-12-20 00:08:25 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:08:25 attempt cap reached; still watching status
+2026-12-20 00:08:56 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:08:56 attempt cap reached; still watching status
+2026-12-20 00:09:27 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:09:27 attempt cap reached; still watching status
+2026-12-20 00:09:58 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:09:58 attempt cap reached; still watching status
+2026-12-20 00:10:28 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:10:28 attempt cap reached; still watching status
+2026-12-20 00:10:59 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:10:59 attempt cap reached; still watching status
+2026-12-20 00:11:30 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:11:30 attempt cap reached; still watching status
+2026-12-20 00:12:00 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:12:00 attempt cap reached; still watching status
+2026-12-20 00:12:31 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:12:31 attempt cap reached; still watching status
+2026-12-20 00:13:02 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:13:02 attempt cap reached; still watching status
+2026-12-20 00:13:32 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:13:32 attempt cap reached; still watching status
+2026-12-20 00:14:03 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:14:03 attempt cap reached; still watching status
+2026-12-20 00:14:34 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:14:34 attempt cap reached; still watching status
+2026-12-20 00:15:04 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:15:04 attempt cap reached; still watching status
+2026-12-20 00:15:35 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:15:35 attempt cap reached; still watching status
+2026-12-20 00:16:06 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:16:06 attempt cap reached; still watching status
+2026-12-20 00:16:36 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:16:36 attempt cap reached; still watching status
+2026-12-20 00:17:07 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:17:07 attempt cap reached; still watching status
+2026-12-20 00:17:38 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:17:38 attempt cap reached; still watching status
+2026-12-20 00:18:09 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:18:09 attempt cap reached; still watching status
+2026-12-20 00:18:39 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:18:39 attempt cap reached; still watching status
+2026-12-20 00:19:10 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:19:10 attempt cap reached; still watching status
+2026-12-20 00:19:41 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:19:41 attempt cap reached; still watching status
+2026-12-20 00:20:11 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:20:11 attempt cap reached; still watching status
+2026-12-20 00:20:42 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:20:42 attempt cap reached; still watching status
+2026-12-20 00:21:13 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:21:13 attempt cap reached; still watching status
+2026-12-20 00:21:44 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:21:44 attempt cap reached; still watching status
+2026-12-20 00:22:14 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:22:14 attempt cap reached; still watching status
+2026-12-20 00:22:45 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:22:45 attempt cap reached; still watching status
+2026-12-20 00:23:16 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:23:16 attempt cap reached; still watching status
+2026-12-20 00:23:46 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:23:46 attempt cap reached; still watching status
+2026-12-20 00:23:46 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
+2026-12-20 00:24:18 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:24:18 attempt cap reached; still watching status
+2026-12-20 00:24:49 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:24:49 attempt cap reached; still watching status
+2026-12-20 00:25:20 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:25:20 attempt cap reached; still watching status
+2026-12-20 00:25:50 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:25:50 attempt cap reached; still watching status
+2026-12-20 00:26:21 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:26:21 attempt cap reached; still watching status
+2026-12-20 00:26:52 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:26:52 attempt cap reached; still watching status
+2026-12-20 00:27:23 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:27:23 attempt cap reached; still watching status
+2026-12-20 00:27:53 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:27:53 attempt cap reached; still watching status
+2026-12-20 00:28:24 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:28:24 attempt cap reached; still watching status
+2026-12-20 00:28:55 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:28:55 attempt cap reached; still watching status
+2026-12-20 00:29:25 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:29:25 attempt cap reached; still watching status
+2026-12-20 00:29:56 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:29:56 attempt cap reached; still watching status
+2026-12-20 00:30:27 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:30:27 attempt cap reached; still watching status
+2026-12-20 00:30:57 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:30:57 attempt cap reached; still watching status
+2026-12-20 00:31:28 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:31:28 attempt cap reached; still watching status
+2026-12-20 00:31:59 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-20 00:31:59 attempt cap reached; still watching status
+2026-12-20 00:32:30 no chart open
+2026-12-20 00:33:00 no chart open
+2026-12-20 00:33:31 no chart open
+2026-12-20 00:34:02 no chart open
+2026-12-20 00:34:32 no chart open
+2026-12-20 00:35:03 no chart open
+2026-12-20 00:35:34 no chart open
+2026-12-20 00:36:06 no chart open
+2026-12-20 00:36:37 no chart open
+2026-12-20 00:37:07 no chart open
+2026-12-20 00:37:38 no chart open
+2026-12-20 00:38:09 no chart open
+2026-12-20 00:38:39 no chart open
+2026-12-20 00:39:10 no chart open
+2026-12-20 00:39:41 no chart open
+2026-12-20 00:40:12 no chart open
+2026-12-20 00:40:42 no chart open
+2026-12-20 00:41:13 no chart open
+2026-12-20 00:41:44 no chart open
+2026-12-20 00:42:14 no chart open
+2026-12-20 00:42:45 no chart open
+2026-12-20 00:43:16 no chart open
+2026-12-20 00:43:48 no chart open
+2026-12-20 00:44:18 no chart open
+2026-12-20 00:44:49 no chart open
+2026-12-20 00:45:20 no chart open
+2026-12-20 00:45:50 no chart open
+2026-12-20 00:46:21 no chart open
+2026-12-20 00:46:52 no chart open
+2026-12-20 00:47:23 no chart open
+2026-12-20 00:47:53 no chart open
+2026-12-20 00:48:24 no chart open
+2026-12-20 00:48:55 no chart open
+2026-12-20 00:49:25 no chart open
+2026-12-20 00:49:56 no chart open
+2026-12-20 00:50:27 no chart open
+2026-12-20 00:50:58 no chart open
+2026-12-20 00:51:29 no chart open
+2026-12-20 00:52:00 no chart open
+2026-12-20 00:52:31 no chart open
+2026-12-20 00:53:02 no chart open
+2026-12-20 00:53:32 no chart open
+2026-12-20 00:54:03 no chart open
+2026-12-20 00:54:34 no chart open
+2026-12-20 00:55:04 no chart open
+2026-12-20 00:55:35 no chart open
+2026-12-20 00:56:06 no chart open
+2026-12-20 00:56:36 no chart open
+2026-12-20 00:57:07 no chart open
+2026-12-20 00:57:38 no chart open
+2026-12-20 00:58:09 no chart open
+2026-12-20 00:58:39 no chart open
+2026-12-20 00:59:11 no chart open
+2026-12-20 00:59:42 no chart open
+2026-12-20 01:00:13 no chart open
+2026-12-20 01:00:43 no chart open
+2026-12-20 01:01:14 no chart open
+2026-12-20 01:01:45 no chart open
+2026-12-20 01:02:16 no chart open
+2026-12-20 01:02:46 no chart open
+2026-12-20 01:03:17 no chart open
+2026-12-20 01:03:48 no chart open
+2026-12-20 01:04:18 no chart open
+2026-12-20 01:04:49 no chart open
+2026-12-20 01:05:20 no chart open
+2026-12-20 01:05:51 no chart open
+2026-12-20 01:06:21 no chart open
+2026-12-20 01:06:53 no chart open
+2026-12-20 01:07:24 no chart open
+2026-12-20 01:07:55 no chart open
+2026-12-20 01:08:25 no chart open
+2026-12-20 01:08:56 no chart open
+2026-12-20 01:09:27 no chart open
+2026-12-20 01:09:57 no chart open
+2026-12-20 01:10:28 no chart open
+2026-12-20 01:10:59 no chart open
+2026-12-20 01:11:30 no chart open
+2026-12-20 01:12:00 no chart open
+2026-12-20 01:12:31 no chart open
+2026-12-20 01:13:02 no chart open
+2026-12-20 01:13:32 no chart open
+2026-12-20 01:14:03 no chart open
+2026-12-20 01:14:35 no chart open
+2026-12-20 01:15:06 no chart open
+2026-12-20 01:15:37 no chart open
+2026-12-20 01:16:07 no chart open
+2026-12-20 01:16:38 no chart open
+2026-12-20 01:17:09 no chart open
+2026-12-20 01:17:39 no chart open
+2026-12-20 01:18:10 no chart open
+2026-12-20 01:18:41 no chart open
+2026-12-20 01:19:11 no chart open
+2026-12-20 01:19:42 no chart open
+2026-12-20 01:20:13 no chart open
+2026-12-20 01:20:44 no chart open
+2026-12-20 01:21:14 no chart open
+2026-12-20 01:21:45 no chart open
+2026-12-20 01:22:17 no chart open
+2026-12-20 01:22:48 no chart open
+2026-12-20 01:23:19 no chart open
+2026-12-20 01:23:49 no chart open
+2026-12-20 01:24:20 no chart open
+2026-12-20 01:24:51 no chart open
+2026-12-20 01:25:21 no chart open
+2026-12-20 01:25:52 no chart open
+2026-12-20 01:26:23 no chart open
+2026-12-20 01:26:53 no chart open
+2026-12-20 01:27:24 no chart open
+2026-12-20 01:27:55 no chart open
+2026-12-20 01:28:25 no chart open
+2026-12-20 01:28:56 no chart open
+2026-12-20 01:29:27 no chart open
+2026-12-20 01:29:59 no chart open
+2026-12-20 01:30:29 no chart open
+2026-12-20 01:31:00 no chart open
+2026-12-20 01:31:31 no chart open
+2026-12-20 01:32:02 no chart open
+2026-12-20 01:32:32 no chart open
+2026-12-20 01:33:03 no chart open
+2026-12-20 01:33:34 no chart open
+2026-12-20 01:34:04 no chart open
+2026-12-20 01:34:35 no chart open
+2026-12-20 01:35:06 no chart open
+2026-12-20 01:35:36 no chart open
+2026-12-20 01:36:07 no chart open
+2026-12-20 01:36:38 no chart open
+2026-12-20 01:37:09 no chart open
+2026-12-20 01:37:41 no chart open
+2026-12-20 01:38:11 no chart open
+2026-12-20 01:38:42 no chart open
+2026-12-20 01:39:13 no chart open
+2026-12-20 01:39:43 no chart open
+2026-12-20 01:40:14 no chart open
+2026-12-20 01:40:45 no chart open
+2026-12-20 01:41:16 no chart open
+2026-12-20 01:41:46 no chart open
+2026-12-20 01:42:17 no chart open
+2026-12-20 01:42:48 no chart open
+2026-12-20 01:43:18 no chart open
+2026-12-20 01:43:49 no chart open
+2026-12-20 01:44:20 no chart open
+2026-12-20 01:44:50 no chart open
+2026-12-20 01:45:23 no chart open
+2026-12-20 01:45:53 no chart open
+2026-12-20 01:46:24 no chart open
+2026-12-20 01:46:55 no chart open
+2026-12-20 01:47:25 no chart open
+2026-12-20 01:47:56 no chart open
+2026-12-20 01:48:27 no chart open
+2026-12-20 01:48:57 no chart open
+2026-12-20 01:49:28 no chart open
+2026-12-20 01:49:59 no chart open
+2026-12-20 01:50:30 no chart open
+2026-12-20 01:51:00 no chart open
+2026-12-20 01:51:31 no chart open
+2026-12-20 01:52:02 no chart open
+2026-12-20 01:52:32 no chart open
+2026-12-20 01:53:04 no chart open
+2026-12-20 01:53:35 no chart open
+2026-12-20 01:54:06 no chart open
+2026-12-20 01:54:36 no chart open
+2026-12-20 01:55:07 no chart open
+2026-12-20 01:55:38 no chart open
+2026-12-20 01:56:09 no chart open
+2026-12-20 01:56:39 no chart open
+2026-12-20 01:57:15 no chart open
+2026-12-20 01:57:46 no chart open
+2026-12-20 01:58:17 no chart open
+2026-12-20 01:58:47 no chart open
+2026-12-20 01:59:18 no chart open
+2026-12-20 01:59:49 no chart open
+2026-12-20 02:00:19 no chart open
+2026-12-20 02:00:52 no chart open
+2026-12-20 02:01:22 no chart open
+2026-12-20 02:01:53 no chart open
+2026-12-20 02:02:24 no chart open
+2026-12-20 02:02:54 no chart open
+2026-12-20 02:03:25 no chart open
+2026-12-20 02:03:56 no chart open
+2026-12-20 02:04:27 no chart open
+2026-12-20 02:04:57 no chart open
+2026-12-20 02:05:28 no chart open
+2026-12-20 02:05:59 no chart open
+2026-12-20 02:06:29 no chart open
+2026-12-20 02:07:00 no chart open
+2026-12-20 02:07:31 no chart open
+2026-12-20 02:08:01 no chart open
+2026-12-20 02:08:34 no chart open
+2026-12-20 02:09:04 no chart open
+2026-12-20 02:09:35 no chart open
+2026-12-20 02:10:06 no chart open
+2026-12-20 02:10:36 no chart open
+2026-12-20 02:11:07 no chart open
+2026-12-20 02:11:38 no chart open
+2026-12-20 02:12:08 no chart open
+2026-12-20 02:12:39 no chart open
+2026-12-20 02:13:10 no chart open
+2026-12-20 02:13:40 no chart open
+2026-12-20 02:14:11 no chart open
+2026-12-20 02:14:42 no chart open
+2026-12-20 02:15:13 no chart open
+2026-12-20 02:15:43 no chart open
+2026-12-20 02:16:16 no chart open
+2026-12-20 02:16:46 no chart open
+2026-12-20 02:17:17 no chart open
+2026-12-20 02:17:48 no chart open
+2026-12-20 02:18:18 no chart open
+2026-12-20 02:18:49 no chart open
+2026-12-20 02:19:20 no chart open
+2026-12-20 02:19:50 no chart open
+2026-12-20 02:20:21 no chart open
+2026-12-20 02:20:52 no chart open
+2026-12-20 02:21:23 no chart open
+2026-12-20 02:21:53 no chart open
+2026-12-20 02:22:24 no chart open
+2026-12-20 02:22:55 no chart open
+2026-12-20 02:23:25 no chart open
+2026-12-20 02:23:58 no chart open
+2026-12-20 02:24:28 no chart open
+2026-12-20 02:24:59 no chart open
+2026-12-20 02:25:30 no chart open
+2026-12-20 02:26:00 no chart open
+2026-12-20 02:26:31 no chart open
+2026-12-20 02:27:02 no chart open
+2026-12-20 02:27:32 no chart open
+2026-12-20 02:28:03 no chart open
+2026-12-20 02:28:34 no chart open
+2026-12-20 02:29:04 no chart open
+2026-12-20 02:29:35 no chart open
+2026-12-20 02:30:06 no chart open
+2026-12-20 02:30:37 no chart open
+2026-12-20 02:31:07 no chart open
+2026-12-20 02:31:39 no chart open
+2026-12-20 02:32:10 no chart open
+2026-12-20 02:32:41 no chart open
+2026-12-20 02:33:11 no chart open
+2026-12-20 02:33:42 no chart open
+2026-12-20 02:34:13 no chart open
+2026-12-20 02:34:43 no chart open
+2026-12-20 02:35:14 no chart open
+2026-12-20 02:35:45 no chart open
+2026-12-20 02:36:15 no chart open
+2026-12-20 02:36:46 no chart open
+2026-12-20 02:37:17 no chart open
+2026-12-20 02:37:48 no chart open
+2026-12-20 02:38:18 no chart open
+2026-12-20 02:38:49 no chart open
+2026-12-20 02:39:21 no chart open
+2026-12-20 02:39:52 no chart open
+2026-12-20 02:40:22 no chart open
+2026-12-20 02:40:53 no chart open
+2026-12-20 02:41:24 no chart open
+2026-12-20 02:41:55 no chart open
+2026-12-20 02:42:25 no chart open
+2026-12-20 02:42:56 no chart open
+2026-12-20 02:43:27 no chart open
+2026-12-20 02:43:57 no chart open
+2026-12-20 02:44:28 no chart open
+2026-12-20 02:44:59 no chart open
+2026-12-20 02:45:29 no chart open
+2026-12-20 02:46:00 no chart open
+2026-12-20 02:46:31 no chart open
+2026-12-20 02:47:03 no chart open
+2026-12-20 02:47:33 no chart open
+2026-12-20 02:48:04 no chart open
+2026-12-20 02:48:35 no chart open
+2026-12-20 02:49:05 no chart open
+2026-12-20 02:49:36 no chart open
+2026-12-20 02:50:07 no chart open
+2026-12-20 02:50:38 no chart open
+2026-12-20 02:51:08 no chart open
+2026-12-20 02:51:39 no chart open
+2026-12-20 02:52:10 no chart open
+2026-12-20 02:52:40 no chart open
+2026-12-20 02:53:11 no chart open
+2026-12-20 02:53:42 no chart open
+2026-12-20 02:54:13 no chart open
+2026-12-20 02:54:45 no chart open
+2026-12-20 02:55:15 no chart open
+2026-12-20 02:55:46 no chart open
+2026-12-20 02:56:17 no chart open
+2026-12-20 02:56:47 no chart open
+2026-12-20 02:57:18 no chart open
+2026-12-20 02:57:49 no chart open
+2026-12-20 02:58:19 no chart open
+2026-12-20 02:58:50 no chart open
+2026-12-20 02:59:21 no chart open
+2026-12-20 02:59:52 no chart open
+2026-12-20 03:00:22 no chart open
+2026-12-20 03:00:53 no chart open
+2026-12-20 03:01:24 no chart open
+2026-12-20 03:01:54 no chart open
+2026-12-20 03:02:26 no chart open
+2026-12-20 03:02:57 no chart open
+2026-12-20 03:03:28 no chart open
+2026-12-20 03:03:58 no chart open
+2026-12-20 03:04:29 no chart open
+2026-12-20 03:05:00 no chart open
+2026-12-20 03:05:31 no chart open
+2026-12-20 03:06:01 no chart open
+2026-12-20 03:06:32 no chart open
+2026-12-20 03:07:03 no chart open
+2026-12-20 03:07:33 no chart open
+2026-12-20 03:08:04 no chart open
+2026-12-20 03:08:35 no chart open
+2026-12-20 03:09:05 no chart open
+2026-12-20 03:09:36 no chart open
+2026-12-20 03:10:08 no chart open
+2026-12-20 03:10:39 no chart open
+2026-12-20 03:11:09 no chart open
+2026-12-20 03:11:40 no chart open
+2026-12-20 03:12:11 no chart open
+2026-12-20 03:12:42 no chart open
+2026-12-20 03:13:12 no chart open
+2026-12-20 03:13:43 no chart open
+2026-12-20 03:14:14 no chart open
+2026-12-20 03:14:44 no chart open
+2026-12-20 03:15:15 no chart open
+2026-12-20 03:15:46 no chart open
+2026-12-20 03:16:17 no chart open
+2026-12-20 03:16:47 no chart open
+2026-12-20 03:17:18 no chart open
+2026-12-20 03:17:50 no chart open
+2026-12-20 03:18:21 no chart open
+2026-12-20 03:18:51 no chart open
+2026-12-20 03:19:22 no chart open
+2026-12-20 03:19:53 no chart open
+2026-12-20 03:20:23 no chart open
+2026-12-20 03:20:54 no chart open
+2026-12-20 03:21:25 no chart open
+2026-12-20 03:21:56 no chart open
+2026-12-20 03:22:26 no chart open
+2026-12-20 03:22:57 no chart open
+2026-12-20 03:23:28 no chart open
+2026-12-20 03:23:58 no chart open
+2026-12-20 03:24:29 no chart open
+2026-12-20 03:25:00 no chart open
+2026-12-20 03:25:32 no chart open
+2026-12-20 03:26:03 no chart open
+2026-12-20 03:26:34 no chart open
+2026-12-20 03:27:04 no chart open
+2026-12-20 03:27:35 no chart open
+2026-12-20 03:28:06 no chart open
+2026-12-20 03:28:36 no chart open
+2026-12-20 03:29:07 no chart open
+2026-12-20 03:29:38 no chart open
+2026-12-20 03:30:09 no chart open
+2026-12-20 03:30:39 no chart open
+2026-12-20 03:31:10 no chart open
+2026-12-20 03:31:41 no chart open
+2026-12-20 03:32:11 no chart open
+2026-12-20 03:32:42 no chart open
+2026-12-20 03:33:14 no chart open
+2026-12-20 03:33:45 no chart open
+2026-12-20 03:34:16 no chart open
+2026-12-20 03:34:46 no chart open
+2026-12-20 03:35:17 no chart open
+2026-12-20 03:35:48 no chart open
+2026-12-20 03:36:19 no chart open
+2026-12-20 03:36:49 no chart open
+2026-12-20 03:37:20 no chart open
+2026-12-20 03:37:51 no chart open
+2026-12-20 03:38:21 no chart open
+2026-12-20 03:38:52 no chart open
+2026-12-20 03:39:23 no chart open
+2026-12-20 03:39:53 no chart open
+2026-12-20 03:40:24 no chart open
+2026-12-20 03:40:56 no chart open
+2026-12-20 03:41:27 no chart open
+2026-12-20 03:41:58 no chart open
+2026-12-20 03:42:28 no chart open
+2026-12-20 03:42:59 no chart open
+2026-12-20 03:43:30 no chart open
+2026-12-20 03:44:00 no chart open
+2026-12-20 03:44:31 no chart open
+2026-12-20 03:45:02 no chart open
+2026-12-20 03:45:33 no chart open
+2026-12-20 03:46:03 no chart open
+2026-12-20 03:46:34 no chart open
+2026-12-20 03:47:05 no chart open
+2026-12-20 03:47:35 no chart open
+2026-12-20 03:48:06 no chart open
+2026-12-20 03:48:38 no chart open
+2026-12-20 03:49:09 no chart open
+2026-12-20 03:49:39 no chart open
+2026-12-20 03:50:10 no chart open
+2026-12-20 03:50:41 no chart open
+2026-12-20 03:51:11 no chart open
+2026-12-20 03:51:42 no chart open
+2026-12-20 03:52:13 no chart open
+2026-12-20 03:52:43 no chart open
+2026-12-20 03:53:14 no chart open
+2026-12-20 03:53:45 no chart open
+2026-12-20 03:54:16 no chart open
+2026-12-20 03:54:46 no chart open
+2026-12-20 03:55:17 no chart open
+2026-12-20 03:55:48 no chart open
+2026-12-20 03:56:20 no chart open
+2026-12-20 03:56:50 no chart open
+2026-12-20 03:57:21 no chart open
+2026-12-20 03:57:52 no chart open
+2026-12-20 03:58:22 no chart open
+2026-12-20 03:58:53 no chart open
+2026-12-20 03:59:24 no chart open
+2026-12-20 03:59:55 no chart open
+2026-12-20 04:00:25 no chart open
+2026-12-20 04:00:56 no chart open
+2026-12-20 04:01:27 no chart open
+2026-12-20 04:01:57 no chart open
+2026-12-20 04:02:28 no chart open
+2026-12-20 04:02:59 no chart open
+2026-12-20 04:03:29 no chart open
+2026-12-20 04:04:02 no chart open
+2026-12-20 04:04:32 no chart open
+2026-12-20 04:05:03 no chart open
+2026-12-20 04:05:34 no chart open
+2026-12-20 04:06:04 no chart open
+2026-12-20 04:06:35 no chart open
+2026-12-20 04:07:06 no chart open
+2026-12-20 04:07:36 no chart open
+2026-12-20 04:08:07 no chart open
+2026-12-20 04:08:38 no chart open
+2026-12-20 04:09:09 no chart open
+2026-12-20 04:09:39 no chart open
+2026-12-20 04:10:10 no chart open
+2026-12-20 04:10:41 no chart open
+2026-12-20 04:11:11 no chart open
+2026-12-20 04:11:44 no chart open
+2026-12-20 04:12:14 no chart open
+2026-12-20 04:12:50 no chart open
+2026-12-20 04:13:21 no chart open
+2026-12-20 04:13:52 no chart open
+2026-12-20 04:14:23 no chart open
+2026-12-20 04:14:53 no chart open
+2026-12-20 04:15:24 no chart open
+2026-12-20 04:15:55 no chart open
+2026-12-20 04:16:25 no chart open
+2026-12-20 04:16:56 no chart open
+2026-12-20 04:17:27 no chart open
+2026-12-20 04:17:57 no chart open
+2026-12-20 04:18:28 no chart open
+2026-12-20 04:18:59 no chart open
+2026-12-20 04:19:31 no chart open
+2026-12-20 04:20:02 no chart open
+2026-12-20 04:20:32 no chart open
+2026-12-20 04:21:03 no chart open
+2026-12-20 04:21:34 no chart open
+2026-12-20 04:22:04 no chart open
+2026-12-20 04:22:35 no chart open
+2026-12-20 04:23:06 no chart open
+2026-12-20 04:23:36 no chart open
+2026-12-20 04:24:07 no chart open
+2026-12-20 04:24:38 no chart open
+2026-12-20 04:25:08 no chart open
+2026-12-20 04:25:39 no chart open
+2026-12-20 04:26:10 no chart open
+2026-12-20 04:26:41 no chart open
+2026-12-20 04:27:13 no chart open
+2026-12-20 04:27:43 no chart open
+2026-12-20 04:28:14 no chart open
+2026-12-20 04:28:45 no chart open
+2026-12-20 04:29:15 no chart open
+2026-12-20 04:29:46 no chart open
+2026-12-20 04:30:17 no chart open
+2026-12-20 04:30:48 no chart open
+2026-12-20 04:31:18 no chart open
+2026-12-20 04:31:49 no chart open
+2026-12-20 04:32:20 no chart open
+2026-12-20 04:32:50 no chart open
+2026-12-20 04:33:21 no chart open
+2026-12-20 04:33:52 no chart open
+2026-12-20 04:34:22 no chart open
+2026-12-20 04:34:54 no chart open
+2026-12-20 04:35:25 no chart open
+2026-12-20 04:35:56 no chart open
+2026-12-20 04:36:26 no chart open
+2026-12-20 04:36:57 no chart open
+2026-12-20 04:37:28 no chart open
+2026-12-20 04:37:59 no chart open
+2026-12-20 04:38:29 no chart open
+2026-12-20 04:39:00 no chart open
+2026-12-20 04:39:31 no chart open
+2026-12-20 04:40:01 no chart open
+2026-12-20 04:40:32 no chart open
+2026-12-20 04:41:03 no chart open
+2026-12-20 04:41:33 no chart open
+2026-12-20 04:42:04 no chart open
+2026-12-20 04:42:36 no chart open
+2026-12-20 04:43:07 no chart open
+2026-12-20 04:43:38 no chart open
+2026-12-20 04:44:08 no chart open
+2026-12-20 04:44:39 no chart open
+2026-12-20 04:45:10 no chart open
+2026-12-20 04:45:40 no chart open
+2026-12-20 04:46:11 no chart open
+2026-12-20 04:46:42 no chart open
+2026-12-20 04:47:12 no chart open
+2026-12-20 04:47:43 no chart open
+2026-12-20 04:48:14 no chart open
+2026-12-20 04:48:44 no chart open
+2026-12-20 04:49:15 no chart open
+2026-12-20 04:49:46 no chart open
+2026-12-20 04:50:18 no chart open
+2026-12-20 04:50:49 no chart open
+2026-12-20 04:51:19 no chart open
+2026-12-20 04:51:50 no chart open
+2026-12-20 04:52:21 no chart open
+2026-12-20 04:52:51 no chart open
+2026-12-20 04:53:22 no chart open
+2026-12-20 04:53:53 no chart open
+2026-12-20 04:54:23 no chart open
+2026-12-20 04:54:54 no chart open
+2026-12-20 04:55:25 no chart open
+2026-12-20 04:55:55 no chart open
+2026-12-20 04:56:26 no chart open
+2026-12-20 04:56:57 no chart open
+2026-12-20 04:57:28 no chart open
+2026-12-20 04:58:00 no chart open
+2026-12-20 04:58:30 no chart open
+2026-12-20 04:59:01 no chart open
+2026-12-20 04:59:32 no chart open
+2026-12-20 05:00:02 no chart open
+2026-12-20 05:00:33 no chart open
+2026-12-20 05:01:04 no chart open
+2026-12-20 05:01:35 no chart open
+2026-12-20 05:02:05 no chart open
+2026-12-20 05:02:36 no chart open
+2026-12-20 05:03:07 no chart open
+2026-12-20 05:03:37 no chart open
+2026-12-20 05:04:08 no chart open
+2026-12-20 05:04:39 no chart open
+2026-12-20 05:05:09 no chart open
+2026-12-20 05:05:42 no chart open
+2026-12-20 05:06:12 poll window ended
+2026-12-20 05:06:12 EVENT [warn] stopped: Watcher on actions reached the end of its window and stopped
+2026-12-20 10:57:41 [actions] polling /night-chart-status every 30s for 21000s
+2026-12-20 10:57:41 EVENT [info] started: Watcher started on actions: checking every 30s
