@@ -12459,3 +12459,6 @@
 2026-12-20 05:04:08 no chart open
 2026-12-20 05:04:39 no chart open
 2026-12-20 05:05:09 no chart open
+2026-12-20 05:05:42 no chart open
+2026-12-20 05:06:12 poll window ended
+2026-12-20 05:06:12 EVENT [warn] stopped: Watcher on actions reached the end of its window and stopped
